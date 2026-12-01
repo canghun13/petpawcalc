@@ -15,7 +15,7 @@ faqs:
     a: "It depends on size. PetMD's guide puts it at about 7 for medium-sized dogs, a year or two earlier for large and giant breeds, and about 9–10 for small dogs. VCA's veterinary nutritionists describe seniors as dogs in the last 25% of their expected lifespan — about 10–11 for small breeds and 5–8 for large and giant breeds."
   - q: "What did the DNA study of dog aging find?"
     a: "A 2020 study in Cell Systems compared age-related DNA methylation in 104 dogs, mostly Labrador Retrievers, with data from 320 people. It produced the formula human age ≈ 16 × ln(dog age) + 31, under which a 1-year-old dog is about 31, a 4-year-old about 53, and a 12-year-old Labrador about 70. Because it was based mainly on one breed, it may not fit smaller or larger dogs."
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 ---
 
 If someone tells you your 3-year-old dog is "21 in human years", they're using a rule that doesn't match how dogs develop. Dogs grow up very quickly in their first two years, then age at a pace that depends heavily on their size.
@@ -87,7 +87,7 @@ Because larger dogs have shorter lives, they reach the senior stage earlier:
 | PetMD | 7 years for medium dogs; a year or two earlier for large and giant breeds; 9–10 years for small dogs |
 | VCA Hospitals | The last 25% of expected lifespan — about 10–11 years for small breeds and 5–8 years for large and giant breeds |
 
-PetMD recommends checkups **every six months** once a dog is a senior — see [How Often Should You Take Your Dog to the Vet?](/blog/how-often-vet-visits-dog-cost-by-age/) — and feeding needs change too ([How Much Should a Senior Dog Eat?](/blog/how-much-should-senior-dog-eat/)).
+PetMD recommends checkups **every six months** once a dog is a senior — see [How Often Should You Take Your Dog to the Vet?](/blog/how-often-vet-visits-dog-cost-by-age/) — and feeding needs change too ([How Much Should a Senior Dog Eat?](/blog/how-much-should-senior-dog-eat/)). For how many years dogs of a given age usually have left, see the [Dog Life Expectancy Calculator](/tools/dog-life-expectancy-calculator.html).
 
 ## Aging and the Brain
 

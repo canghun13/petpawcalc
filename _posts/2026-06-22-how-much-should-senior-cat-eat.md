@@ -17,14 +17,14 @@ faqs:
     a: "Smaller, more frequent meals suit most healthy senior cats, according to the AAHA guidelines. VCA suggests dividing the daily amount into two, three or four small meals."
   - q: "Why is my senior cat always hungry?"
     a: "A bigger appetite in an older cat, especially with weight loss, can be a sign of hyperthyroidism, diabetes or intestinal disease. It's worth a vet visit with bloodwork rather than simply feeding more."
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 ---
 
 Feeding an older cat isn't just "less food for a less active cat." Cats are unusual: their energy needs **fall through middle age, then rise again** in later years, and many older cats digest protein and fat less efficiently. A cat that's fed less because it's "getting old" can end up losing muscle it can't afford to lose.
 
 ## When Is a Cat Senior?
 
-According to VCA Hospitals' veterinary nutritionists, cats are **mature at about 7–10 years** and **senior from about 10**, following the Feline Veterinary Medical Association. Some cats, depending on breed or health, are considered senior earlier.
+According to VCA Hospitals' veterinary nutritionists, cats are **mature at about 7–10 years** and **senior from about 10**, following the Feline Veterinary Medical Association. Some cats, depending on breed or health, are considered senior earlier. Senior doesn't mean near the end: in UK veterinary records, a cat that had reached 10 lived about 5.5 more years on average ([Cat Life Expectancy Calculator](/tools/cat-life-expectancy-calculator.html)).
 
 ## How Needs Change With Age
 

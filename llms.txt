@@ -7,8 +7,10 @@ PetPawCalc is a free tool-first resource. Every calculator is designed to give p
 ## Tools
 
 - [Dog Age Calculator](https://petpawcalc.com/tools/dog-age-calculator.html): Converts dog years to human years by size using PetMD's veterinarian-written rule — about 15 at age 1, 24 at age 2, then about 4 (small), 4–5 (medium), 5–6 (large) or 7–8 (giant) human years per year.
+- [Dog Life Expectancy Calculator](https://petpawcalc.com/tools/dog-life-expectancy-calculator.html): Shows the average further years lived by UK dogs at each age (Teng et al. 2022 VetCompass life table, 30,563 dogs), the chance of dying before the next birthday, and breed figures from two studies (life expectancy at birth for 18 breeds; McMillan et al. 2024 median lifespans), with an explanation of why the studies differ for breeds such as the French Bulldog and Pug.
 
 - [Cat Age Calculator](https://petpawcalc.com/tools/cat-age-calculator.html): Converts cat years to human years based on feline aging research. Distinguishes between the rapid development phase (years 1–2) and the more gradual aging of adult cats.
+- [Cat Life Expectancy Calculator](https://petpawcalc.com/tools/cat-life-expectancy-calculator.html): Shows the average further years lived by UK cats at each age, by sex and crossbred/purebred status (Teng et al. 2024 VetCompass life tables, 7,936 cats), the chance of dying before the next birthday, breed life expectancy at birth with sample sizes, and a cat-versus-dog comparison of yearly risk.
 
 - [Pet Food Calorie Calculator](https://petpawcalc.com/tools/pet-food-calorie-calculator.html):  Daily calories for dogs and cats: Resting Energy Requirement (70 × kg^0.75) multiplied by the 2021 AAHA Nutrition and Weight Management Guidelines life-stage factors (neutered, intact, inactive, growth, senior), shown as a range; weight loss uses 1.0 × RER (dogs) or 0.8 × RER (cats) at the target weight with AAHA loss rates.
 

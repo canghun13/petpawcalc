@@ -1,9 +1,9 @@
 ---
 layout: tool
 title: Pet Insurance Waiting Period Tracker — When Does Coverage Actually Start?
-description: "Enter your pet insurance policy's effective date and waiting periods to see when accident, illness and orthopedic coverage start — and whether the waits exceed the NAIC model law's limits."
+description: "See when accident, illness and orthopedic coverage start on your pet insurance policy, with the waiting periods ten major insurers publish (checked December 2026) and the NAIC model law's limits."
 permalink: /tools/pet-insurance-waiting-period-tracker.html
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 ---
 <script type="application/ld+json">
 {
@@ -108,6 +108,20 @@ last_modified_at: 2026-11-25
       <p style="font-size: 0.8rem; color: var(--brown-mid); margin-top: 6px;">This is your policy's start date, not the day you signed up — check your policy documents, since some insurers activate coverage the day after purchase.</p>
     </div>
     <div class="form-group">
+      <label for="wp-insurer">Fill In From an Insurer (optional)</label>
+      <select id="wp-insurer" onchange="fillInsurerWp()" style="width: 100%; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.95rem; background: var(--white); color: var(--brown);">
+        <option value="">— I'll enter my policy's numbers —</option>
+        <option value="trupanion">Trupanion</option>
+        <option value="lemonade">Lemonade</option>
+        <option value="healthypaws">Healthy Paws</option>
+        <option value="petsbest_new">Pets Best (newer policies)</option>
+        <option value="petsbest_old">Pets Best (older policies)</option>
+        <option value="fetch">Fetch</option>
+        <option value="spot">Spot</option>
+      </select>
+      <p id="wp-insurer-note" style="font-size: 0.8rem; color: var(--brown-mid); margin-top: 6px;">Fills the three boxes below with the waiting periods each insurer publishes on its own website (checked December 2026). Your policy documents are what count, because waits can differ by state and policy date.</p>
+    </div>
+    <div class="form-group">
       <label for="wp-accident">Accident Waiting Period</label>
       <select id="wp-accident">
         <option value="0">None</option>
@@ -163,10 +177,31 @@ last_modified_at: 2026-11-25
     </ul>
     <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">New Hampshire's pet insurance law, for example, includes the same three rules. If your state hasn't adopted the model act, longer waits — such as several months for orthopedic conditions — may still appear in policies, so read yours.</p>
 
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">Waiting Periods at Major Insurers</h2>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">What each insurer says on its own website, checked in December 2026. Waits can change and can differ by state, so treat this as a starting point and confirm in your policy.</p>
+    <div class="table-wrapper" style="margin-bottom: 16px;">
+    <table style="width:100%; border-collapse: collapse; font-size: 0.9rem;">
+      <thead><tr><th style="text-align:left; padding: 10px 12px; border: 1px solid var(--border);">Insurer</th><th style="text-align:left; padding: 10px 12px; border: 1px solid var(--border);">Accidents</th><th style="text-align:left; padding: 10px 12px; border: 1px solid var(--border);">Illnesses</th><th style="text-align:left; padding: 10px 12px; border: 1px solid var(--border);">Orthopedic / cruciate</th><th style="text-align:left; padding: 10px 12px; border: 1px solid var(--border);">Notes</th></tr></thead>
+      <tbody>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Trupanion</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">5 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">30 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">No separate wait listed</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Coverage dates may vary by location.</td></tr>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Lemonade</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">None</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">14 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">30 days, including cruciate ligament injuries</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Page updated October 2026.</td></tr>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Healthy Paws</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">15 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">15 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Hip dysplasia: 12 months</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Hip dysplasia covered only if enrolled before age 6; a vet exam is required around the start date.</td></tr>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Pets Best (newer policies)</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">None</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">14 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Cruciate ligament: 30 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">For policies bought on or after a state-set date, such as June 30, 2025.</td></tr>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Pets Best (older policies)</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">3 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">14 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Cruciate ligament: 6 months</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;"></td></tr>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Fetch</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Up to 15 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Up to 15 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">6 months (hip dysplasia, cruciate ligaments)</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Knee waiver: vet exam within 180 days of enrolling, records sent with the first claim.</td></tr>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Spot</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">14 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">14 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">14 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Next-day accident cover in some states.</td></tr>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">MetLife Pet</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">None</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">14 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Cruciate: may be 6 months on some policies</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Illness wait may be waived for some partner-shelter adoptions.</td></tr>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Figo</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">1 day</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Not stated on its coverage page</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">6 months</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">An orthopedic waiver in the first 30 days removes the 6-month wait.</td></tr>
+        <tr><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Embrace</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Not stated on its help page</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">14 days</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">Varies by state (dogs only)</td><td style="padding: 10px 12px; border: 1px solid var(--border); vertical-align: top;">An orthopedic exam can shorten it to as little as 14 days in some states.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Comparison sites don't always agree with the insurers' own pages, or with each other. For the same companies, one widely read comparison table lists Trupanion's illness wait as 30 days and another as 14; one lists Lemonade's accident wait as immediate and another as 2 days. Trupanion's and Lemonade's own pages say 30 days and none. Differences like these usually come from policy changes over time and state versions, which is why the policy documents are the final word.</p>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Two patterns stand out. Orthopedic and knee waits vary the most, from no separate wait to 12 months for hip dysplasia. And several insurers have shortened them recently: Pets Best's newer policies cut the cruciate wait from 6 months to 30 days, which is the NAIC model act's cap. If a cruciate tear is a worry for your breed, the orthopedic column matters more than the headline accident and illness numbers.</p>
     <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">The Pre-Existing Condition Trap</h2>
     <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The model act defines a pre-existing condition as one where, before the policy took effect <strong>or during any waiting period</strong>, a vet gave medical advice, the pet was treated, or records show signs or symptoms. So something that first appears during a waiting period can be excluded even after the wait ends. If you notice anything during the waiting period, ask your insurer how it will be handled before assuming it's covered.</p>
     <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The act also says a condition that was covered can't be reclassified as pre-existing when the policy renews.</p>
-    <p style="color: var(--brown-light); font-size: 0.85rem; line-height: 1.6; margin-bottom: 24px;">Sources: National Association of Insurance Commissioners, <em>Pet Insurance Model Act</em> (MO-633, 2022); New Hampshire RSA 402-P:4. Full list on our <a href="/sources.html">sources page</a>.</p>
+    <p style="color: var(--brown-light); font-size: 0.85rem; line-height: 1.6; margin-bottom: 24px;">Sources: National Association of Insurance Commissioners, <em>Pet Insurance Model Act</em> (MO-633, 2022); New Hampshire RSA 402-P:4; waiting-period pages of Trupanion, Lemonade, Healthy Paws, Pets Best, Fetch, Spot, MetLife Pet, Figo and Embrace (checked December 2026). Full list on our <a href="/sources.html">sources page</a>.</p>
 
     <div class="post-cta">
       <p>Want a premium estimate first? → <a href="/tools/pet-insurance-cost-estimator.html">Try the Pet Insurance Cost Estimator</a></p>
@@ -246,6 +281,17 @@ function doPrintWp(dateId) {
   window.print();
 }
 
+const INSURERS_WP = {"trupanion": [5, 30, "same", "Trupanion: 5 days for injuries, 30 days for illnesses, no condition-specific waits listed."], "lemonade": [0, 14, "30", "Lemonade: no accident wait, 14 days for illnesses, 30 days for orthopedic conditions including cruciate ligament injuries."], "healthypaws": [15, 15, "same", "Healthy Paws: 15 days for accidents and illnesses. Hip dysplasia has its own 12-month wait and is covered only if your pet was enrolled before age 6."], "petsbest_new": [0, 14, "30", "Pets Best (policies bought on or after a state-set date, such as June 30, 2025): no accident wait, 14 days for illnesses, 30 days for cruciate ligament conditions."], "petsbest_old": [3, 14, "180", "Pets Best (older policies): 3 days for accidents, 14 days for illnesses, 6 months for cruciate ligament conditions."], "fetch": [15, 15, "180", "Fetch: up to 15 days for accidents and illnesses, 6 months for orthopedic conditions such as hip dysplasia and cruciate tears. A knee waiver is available with a vet exam within 180 days of enrolling."], "spot": [14, 14, "same", "Spot: 14 days for accidents, illnesses and orthopedic conditions; next-day accident cover in some states."]};
+function fillInsurerWp() {
+  const key = document.getElementById('wp-insurer').value;
+  const note = document.getElementById('wp-insurer-note');
+  if (!key) { note.textContent = 'Fills the three boxes below with the waiting periods each insurer publishes on its own website (checked December 2026). Your policy documents are what count, because waits can differ by state and policy date.'; return; }
+  const p = INSURERS_WP[key];
+  document.getElementById('wp-accident').value = String(p[0]);
+  document.getElementById('wp-illness').value = String(p[1]);
+  document.getElementById('wp-ortho').value = p[2];
+  note.textContent = p[3] + ' Check your own policy: waits can differ by state.';
+}
 function addDaysWp(date, days) {
   const d = new Date(date);
   d.setDate(d.getDate() + days);

@@ -1,0 +1,321 @@
+---
+layout: tool
+title: "Cat Life Expectancy Calculator — Remaining Years by Age, Sex and Breed"
+description: "See how many more years cats of your cat's age and sex lived on average in a UK study of 7,936 cats, with breed figures and how cats compare with dogs at the same age."
+permalink: /tools/cat-life-expectancy-calculator.html
+last_modified_at: 2026-12-01
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Cat Life Expectancy Calculator",
+  "url": "https://petpawcalc.com/tools/cat-life-expectancy-calculator.html",
+  "description": "A free calculator that shows the average further years lived by UK cats at each age, by sex and by crossbred or purebred status (Teng et al. 2024 life tables), the chance of dying before the next birthday, and breed life expectancy at birth.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "PetPawCalc",
+    "url": "https://petpawcalc.com"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long do cats live on average?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In a UK study of 7,936 cats that died under veterinary care between January 2019 and March 2021 (Teng and colleagues, 2024), life expectancy at birth was 11.7 years. Females averaged 12.5 years and males 11.2. Many cats live far longer than the average: a cat that has already reached 15 could expect about 2.7 more years in the same data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my older cat's expected age go up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because a cat that has reached a given age has already survived the risks that end some lives earlier. In the UK life table, a cat that had reached 10 could expect about 5.5 more years, an expected age of about 15.5, and one that had reached 15 about 2.7 more, an expected age of about 17.7."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which cat breeds lived the longest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Among the breeds with enough data in the UK life-table study, Burmese (14.4 years) and Birman (14.4) had the longest life expectancy at birth, and Sphynx (6.7) the shortest. Several breed samples were small, though: the Sphynx figure came from only 18 cats and its likely range ran from about 4.5 to 8.8 years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do neutered cats live longer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the same study, neutered cats that died after 9 months of age lived 1.07 years longer than cats that weren't neutered, after adjusting for the other factors in the researchers' model. That is an association in clinic records, not proof that neutering alone adds the time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do these figures apply to cats in the US?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not exactly. The data came from UK veterinary clinics, and the authors note that breed mix, care and euthanasia practices differ between countries. Cats that never visit a vet aren't included at all. The patterns, such as females outliving males and older cats having a higher expected age, are the most portable part."
+      }
+    }
+  ]
+}
+</script>
+<div class="tool-page">
+  <div class="tool-page-header">
+    <h1>🐈 Cat Life Expectancy Calculator</h1>
+    <p>Enter your cat's age, sex and breed to see how many more years cats like yours lived on average in a large UK study of veterinary records.</p>
+  </div>
+
+  <div class="tool-box">
+    <div class="form-group">
+      <label for="cle-age">Cat's age (completed years)</label>
+      <select id="cle-age" style="width: 100%; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.95rem; background: var(--white); color: var(--brown);">
+        <option value="0">Under 1 year</option><option value="1">1 year</option><option value="2">2 years</option><option value="3">3 years</option><option value="4">4 years</option><option value="5">5 years</option><option value="6">6 years</option><option value="7">7 years</option><option value="8">8 years</option><option value="9">9 years</option><option value="10">10 years</option><option value="11">11 years</option><option value="12">12 years</option><option value="13">13 years</option><option value="14">14 years</option><option value="15">15 years</option><option value="16">16 years</option><option value="17">17 years</option><option value="18">18 years</option><option value="19">19 years</option><option value="20">20 years or older</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="cle-sex">Sex</label>
+      <select id="cle-sex" style="width: 100%; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.95rem; background: var(--white); color: var(--brown);">
+        <option value="">Not sure</option>
+        <option value="f">Female</option>
+        <option value="m">Male</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="cle-breed">Breed</label>
+      <select id="cle-breed" style="width: 100%; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.95rem; background: var(--white); color: var(--brown);">
+        <option value="cross">Mixed breed / domestic shorthair or longhair</option>
+        <option value="pure">Purebred, breed not listed</option>
+        <optgroup label="Breeds with published figures">
+          <option value="burmese">Burmese</option><option value="birman">Birman</option><option value="siamese">Siamese</option><option value="persian">Persian</option><option value="ragdoll">Ragdoll</option><option value="nfc">Norwegian Forest Cat</option><option value="mainecoon">Maine Coon</option><option value="russian">Russian Blue / Russian</option><option value="british">British Shorthair / Longhair</option><option value="bengal">Bengal</option><option value="sphynx">Sphynx</option>
+        </optgroup>
+      </select>
+    </div>
+    <button class="btn-calculate" onclick="calcCatLE()">Show Life Expectancy →</button>
+
+    <div class="result-box" id="cle-result">
+      <div class="print-header">
+        <span class="print-logo">🐾 PetPawCalc</span>
+        <span class="print-date" id="cle-date"></span>
+      </div>
+      <div style="text-align:center; margin-bottom: 12px;">
+        <div style="font-size: 0.9rem; color: var(--brown-mid);" id="cle-label"></div>
+        <div style="font-size: 2rem; font-weight: 700; color: var(--brown);" id="cle-years"></div>
+        <div style="font-size: 0.9rem; color: var(--brown-mid);" id="cle-total"></div>
+      </div>
+      <div id="cle-rows"></div>
+      <p id="cle-risk" style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;"></p>
+      <div id="cle-breed-out"></div>
+      <div class="le-note le-tip"><span>ℹ️</span><span>These are averages from UK veterinary records, not a forecast for one cat. Health, weight and care move an individual cat well above or below them.</span></div>
+      <button class="pdf-btn" id="cle-pdf" onclick="doPrint('cle-date')">🖨️ Save as PDF</button>
+    </div>
+  </div>
+
+  <div class="disclaimer-box" style="margin-top: 40px;">
+    ⚕️ This tool reports published study averages. It can't account for your cat's health, and it isn't a prognosis. Your vet is the right person to ask about a specific illness.
+  </div>
+
+  <div class="no-print" style="margin-top: 48px;">
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px;">How the Calculator Works</h2>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The figures come from life tables built from the records of 7,936 UK cats that died between January 2019 and March 2021, drawn from about 1.25 million cats under veterinary care (Teng and colleagues, 2024, VetCompass). For each age, a life table gives the average number of further years lived by cats that reached that age. The study published separate tables for females, males, crossbred and purebred cats, so the calculator uses the one that matches what you enter, and shows the others for comparison.</p>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">For individual breeds the study reported life expectancy at birth only, so the breed section shows that figure alongside the purebred table.</p>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">Remaining Years by Age and Sex</h2>
+    <div class="table-wrapper" style="margin-bottom: 20px;">
+    <table style="width:100%; border-collapse: collapse; font-size: 0.9rem;">
+      <thead><tr><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Age reached</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">All cats (further years)</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Females</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Males</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Expected age, all cats</th></tr></thead>
+      <tbody>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Birth</td><td style="padding: 8px 10px; border: 1px solid var(--border);">11.7</td><td style="padding: 8px 10px; border: 1px solid var(--border);">12.5</td><td style="padding: 8px 10px; border: 1px solid var(--border);">11.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 11.7</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">2 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">10.7</td><td style="padding: 8px 10px; border: 1px solid var(--border);">11.4</td><td style="padding: 8px 10px; border: 1px solid var(--border);">10.1</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 12.7</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">4 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">9.5</td><td style="padding: 8px 10px; border: 1px solid var(--border);">10.1</td><td style="padding: 8px 10px; border: 1px solid var(--border);">8.9</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 13.5</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">6 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">8.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">8.7</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7.6</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 14.2</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">8 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">6.8</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">6.3</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 14.8</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">10 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">5.5</td><td style="padding: 8px 10px; border: 1px solid var(--border);">5.8</td><td style="padding: 8px 10px; border: 1px solid var(--border);">5.1</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 15.5</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">12 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">4.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">4.5</td><td style="padding: 8px 10px; border: 1px solid var(--border);">4.0</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 16.2</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">14 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">3.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">3.3</td><td style="padding: 8px 10px; border: 1px solid var(--border);">3.0</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 17.2</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">16 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">2.3</td><td style="padding: 8px 10px; border: 1px solid var(--border);">2.4</td><td style="padding: 8px 10px; border: 1px solid var(--border);">2.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 18.3</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">18 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">1.6</td><td style="padding: 8px 10px; border: 1px solid var(--border);">1.7</td><td style="padding: 8px 10px; border: 1px solid var(--border);">1.6</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 19.6</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Females had a clear lead at birth, about 1.3 years (12.5 against 11.2), but the gap narrows with age: by 15 it is under a fifth of a year (2.8 against 2.6), and in the 20-and-over group males are slightly ahead. Crossbred cats had a life expectancy at birth of 11.9 years against 10.4 for purebreds, and the gap is still about half a year at age 10 (5.5 against 5.0).</p>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">How Cats Compare With Dogs</h2>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The same research group built life tables for UK dogs from the same kind of clinic records (dogs that died in 2016–2020). Set side by side, the yearly risk of dying climbs much more slowly for cats:</p>
+    <div class="table-wrapper" style="margin-bottom: 20px;">
+    <table style="width:100%; border-collapse: collapse; font-size: 0.9rem;">
+      <thead><tr><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Age reached</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Cats that died before next birthday</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Dogs that died before next birthday</th></tr></thead>
+      <tbody>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">2 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">4%</td><td style="padding: 8px 10px; border: 1px solid var(--border);">2%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">6 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">4%</td><td style="padding: 8px 10px; border: 1px solid var(--border);">3%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">8 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">5%</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">10 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7%</td><td style="padding: 8px 10px; border: 1px solid var(--border);">13%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">12 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">11%</td><td style="padding: 8px 10px; border: 1px solid var(--border);">24%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">14 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">17%</td><td style="padding: 8px 10px; border: 1px solid var(--border);">42%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Cats lose more lives than dogs in the first few years, but from middle age onwards their risk rises far more gently. At 14, about one cat in six in the data died within the year, against more than two dogs in five. It is one reason a 14-year-old cat is often a healthy senior with years ahead, and why our <a href="/tools/dog-life-expectancy-calculator.html">Dog Life Expectancy Calculator</a> gives much shorter figures at the same ages.</p>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">Breed Figures and Their Limits</h2>
+    <div class="table-wrapper" style="margin-bottom: 20px;">
+    <table style="width:100%; border-collapse: collapse; font-size: 0.9rem;">
+      <thead><tr><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Breed</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Life expectancy at birth (years)</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Likely range (95%)</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Cats in the data</th></tr></thead>
+      <tbody>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Burmese</td><td style="padding: 8px 10px; border: 1px solid var(--border);">14.4</td><td style="padding: 8px 10px; border: 1px solid var(--border);">12.9–15.9</td><td style="padding: 8px 10px; border: 1px solid var(--border);">45</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Birman</td><td style="padding: 8px 10px; border: 1px solid var(--border);">14.4</td><td style="padding: 8px 10px; border: 1px solid var(--border);">12.9–15.9</td><td style="padding: 8px 10px; border: 1px solid var(--border);">38</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Siamese</td><td style="padding: 8px 10px; border: 1px solid var(--border);">11.7</td><td style="padding: 8px 10px; border: 1px solid var(--border);">10.6–12.8</td><td style="padding: 8px 10px; border: 1px solid var(--border);">88</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Persian</td><td style="padding: 8px 10px; border: 1px solid var(--border);">10.9</td><td style="padding: 8px 10px; border: 1px solid var(--border);">9.6–12.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">80</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Ragdoll</td><td style="padding: 8px 10px; border: 1px solid var(--border);">10.3</td><td style="padding: 8px 10px; border: 1px solid var(--border);">8.9–11.8</td><td style="padding: 8px 10px; border: 1px solid var(--border);">69</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Norwegian Forest Cat</td><td style="padding: 8px 10px; border: 1px solid var(--border);">9.9</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7.5–12.3</td><td style="padding: 8px 10px; border: 1px solid var(--border);">15</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Maine Coon</td><td style="padding: 8px 10px; border: 1px solid var(--border);">9.7</td><td style="padding: 8px 10px; border: 1px solid var(--border);">8.4–11.0</td><td style="padding: 8px 10px; border: 1px solid var(--border);">69</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Russian Blue / Russian</td><td style="padding: 8px 10px; border: 1px solid var(--border);">9.7</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7.2–12.1</td><td style="padding: 8px 10px; border: 1px solid var(--border);">19</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">British Shorthair / Longhair</td><td style="padding: 8px 10px; border: 1px solid var(--border);">9.6</td><td style="padding: 8px 10px; border: 1px solid var(--border);">8.7–10.4</td><td style="padding: 8px 10px; border: 1px solid var(--border);">194</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Bengal</td><td style="padding: 8px 10px; border: 1px solid var(--border);">8.5</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7.1–9.9</td><td style="padding: 8px 10px; border: 1px solid var(--border);">73</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Sphynx</td><td style="padding: 8px 10px; border: 1px solid var(--border);">6.7</td><td style="padding: 8px 10px; border: 1px solid var(--border);">4.5–8.8</td><td style="padding: 8px 10px; border: 1px solid var(--border);">18</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Treat these as rough. Only about one death in ten in the study was a purebred cat, so several breeds rest on fewer than 50 cats, and the likely range for the Norwegian Forest Cat, Russian Blue and Sphynx spans four to five years. The authors also point out that most deaths (83.7%) were euthanasia, which may make life expectancy look shorter than natural lifespans, and that cats who never see a vet are missing.</p>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">Using the Number</h2>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">A life expectancy figure is most useful for planning: when to move to twice-yearly senior checkups, when to start routine bloodwork, and how to budget for the conditions that become common in older cats, such as <a href="/blog/cat-kidney-disease-cost-by-stage/">kidney disease</a> and <a href="/blog/cat-hyperthyroidism-treatment-cost/">hyperthyroidism</a>. For checkup timing, see the <a href="/tools/cat-vet-visit-scheduler.html">Cat Vet Visit Scheduler</a>; for diet, <a href="/blog/how-much-should-senior-cat-eat/">How Much Should a Senior Cat Eat?</a>; and for the later stages, the <a href="/tools/cat-quality-of-life-calculator.html">Cat Quality of Life Calculator</a>. To convert your cat's age into human years instead, use the <a href="/tools/cat-age-calculator.html">Cat Age Calculator</a>.</p>
+    <p style="color: var(--brown-light); font-size: 0.85rem; line-height: 1.6; margin-bottom: 24px;">Sources: Teng KT, Church DB, Brodbelt DC, O'Neill DG. <em>Life tables of annual life expectancy and risk factors for mortality in cats in the UK.</em> Journal of Feline Medicine and Surgery, 2024 (VetCompass); dog comparison from Teng KT et al., <a href="https://doi.org/10.1038/s41598-022-10341-6" target="_blank" rel="noopener">Scientific Reports, 2022</a>. Full list on our <a href="/sources.html">sources page</a>.</p>
+    <div class="post-cta">
+      <p>How old is your cat in human years? → <a href="/tools/cat-age-calculator.html">Cat Age Calculator</a></p>
+    </div>
+    <div class="post-cta">
+      <p>Caring for an older cat? → <a href="/tools/cat-quality-of-life-calculator.html">Cat Quality of Life Calculator</a></p>
+    </div>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 12px; margin-top: 28px;">Frequently Asked Questions</h2>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">How long do cats live on average?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">In a UK study of 7,936 cats that died under veterinary care between January 2019 and March 2021 (Teng and colleagues, 2024), life expectancy at birth was 11.7 years. Females averaged 12.5 years and males 11.2. Many cats live far longer than the average: a cat that has already reached 15 could expect about 2.7 more years in the same data.</p>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">Why does my older cat's expected age go up?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Because a cat that has reached a given age has already survived the risks that end some lives earlier. In the UK life table, a cat that had reached 10 could expect about 5.5 more years, an expected age of about 15.5, and one that had reached 15 about 2.7 more, an expected age of about 17.7.</p>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">Which cat breeds lived the longest?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Among the breeds with enough data in the UK life-table study, Burmese (14.4 years) and Birman (14.4) had the longest life expectancy at birth, and Sphynx (6.7) the shortest. Several breed samples were small, though: the Sphynx figure came from only 18 cats and its likely range ran from about 4.5 to 8.8 years.</p>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">Do neutered cats live longer?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">In the same study, neutered cats that died after 9 months of age lived 1.07 years longer than cats that weren't neutered, after adjusting for the other factors in the researchers' model. That is an association in clinic records, not proof that neutering alone adds the time.</p>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">Do these figures apply to cats in the US?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Not exactly. The data came from UK veterinary clinics, and the authors note that breed mix, care and euthanasia practices differ between countries. Cats that never visit a vet aren't included at all. The patterns, such as females outliving males and older cats having a higher expected age, are the most portable part.</p>
+  </div>
+</div>
+
+<style>
+.print-header {
+  display: none;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--orange);
+}
+.print-logo { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--orange); }
+.print-date  { font-size: 0.8rem; color: var(--brown-mid); }
+.pdf-btn {
+  display: none;
+  margin-top: 16px;
+  width: 100%;
+  padding: 11px 16px;
+  background: transparent;
+  border: 1.5px solid var(--orange);
+  color: var(--orange);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: all 0.15s ease;
+}
+.pdf-btn:hover { background: var(--orange); color: white; }
+.le-note {
+  display: flex; gap: 10px;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 8px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.le-warn { background: #fdf2f2; border-left: 3px solid #e74c3c; color: #7b1c1c; }
+.le-tip  { background: #fef9e7; border-left: 3px solid #f39c12; color: #7a5c00; }
+@media print {
+  .site-header, .site-footer, .nav-mobile      { display: none !important; }
+  .tool-page-header, .pdf-btn, .btn-calculate  { display: none !important; }
+  .post-cta, .disclaimer-box, .no-print        { display: none !important; }
+  .form-group                                  { display: none !important; }
+  .tool-box {
+    box-shadow: none !important; border: none !important;
+    background: none !important; padding: 0 !important; margin: 0 !important;
+  }
+  .result-box  { box-shadow: none !important; }
+  .print-header { display: flex !important; }
+  html, body { height: auto !important; padding: 0 !important; margin: 0 !important; }
+  body, main, .main-content, .page-wrapper { padding: 0 !important; margin: 0 !important; }
+  .tool-page { padding: 32px 48px !important; margin: 0 !important; height: auto !important; }
+  .result-box { page-break-inside: avoid; }
+}
+</style>
+<script>
+function doPrint(dateId) {
+  document.getElementById(dateId).textContent =
+    new Date().toLocaleDateString("en-US", {year:"numeric", month:"long", day:"numeric"});
+  window.print();
+}
+</script>
+<script>
+var CLE = { all: [11.74, 11.19, 10.72, 10.16, 9.48, 8.81, 8.15, 7.46, 6.76, 6.08, 5.46, 4.83, 4.24, 3.7, 3.17, 2.72, 2.31, 1.9, 1.63, 1.4, 1.32], f: [12.51, 11.95, 11.43, 10.86, 10.11, 9.4, 8.67, 7.94, 7.19, 6.47, 5.77, 5.09, 4.48, 3.87, 3.29, 2.78, 2.38, 1.95, 1.66, 1.44, 1.29], m: [11.18, 10.55, 10.08, 9.53, 8.89, 8.23, 7.64, 6.97, 6.32, 5.67, 5.13, 4.53, 3.97, 3.48, 3.02, 2.63, 2.22, 1.83, 1.57, 1.33, 1.35], cross: [11.89, 11.29, 10.8, 10.21, 9.52, 8.85, 8.2, 7.51, 6.8, 6.13, 5.51, 4.87, 4.29, 3.74, 3.2, 2.73, 2.32, 1.92, 1.63, 1.41, 1.32], pure: [10.41, 10.17, 9.91, 9.56, 8.91, 8.26, 7.58, 6.96, 6.26, 5.58, 4.97, 4.34, 3.72, 3.19, 2.76, 2.45, 2.12, 1.62, 1.52, 1.35, 1.22] };
+var CLE_Q = [0.039, 0.047, 0.041, 0.032, 0.036, 0.039, 0.039, 0.041, 0.049, 0.064, 0.069, 0.087, 0.109, 0.131, 0.17, 0.212, 0.246, 0.341, 0.404, 0.492, null];
+var CLE_B = {"burmese": ["Burmese", 14.42, 12.91, 15.93, 45], "birman": ["Birman", 14.39, 12.87, 15.91, 38], "siamese": ["Siamese", 11.69, 10.56, 12.82, 88], "persian": ["Persian", 10.93, 9.63, 12.23, 80], "ragdoll": ["Ragdoll", 10.31, 8.86, 11.76, 69], "nfc": ["Norwegian Forest Cat", 9.95, 7.55, 12.35, 15], "mainecoon": ["Maine Coon", 9.71, 8.42, 11.0, 69], "russian": ["Russian Blue / Russian", 9.65, 7.2, 12.1, 19], "british": ["British Shorthair / Longhair", 9.58, 8.73, 10.43, 194], "bengal": ["Bengal", 8.51, 7.12, 9.9, 73], "sphynx": ["Sphynx", 6.68, 4.53, 8.83, 18]};
+function cleFmt(n) { return (Math.round(n * 10) / 10).toFixed(1); }
+function calcCatLE() {
+  var x = parseInt(document.getElementById('cle-age').value, 10);
+  var sex = document.getElementById('cle-sex').value;
+  var br = document.getElementById('cle-breed').value;
+  var type = br === 'cross' ? 'cross' : 'pure';
+  var main = sex ? sex : type;
+  var names = { all: 'all cats', f: 'female cats', m: 'male cats', cross: 'crossbred cats', pure: 'purebred cats' };
+  var e = CLE[main][x];
+  document.getElementById('cle-label').textContent = (x === 0 ? 'Life expectancy at birth, ' : 'Average further years for ' ) + (x === 0 ? names[main] : names[main] + ' that reached ' + x + (x === 20 ? ' or older' : ''));
+  document.getElementById('cle-years').textContent = cleFmt(e) + ' years';
+  document.getElementById('cle-total').textContent = x === 0 ? '' : 'An expected age of about ' + cleFmt(x + e);
+  var keys = ['all'];
+  if (sex) keys.push(sex === 'f' ? 'm' : 'f');
+  keys.push(type);
+  var rows = '';
+  keys.forEach(function(k) {
+    if (k === main) return;
+    rows += '<div style="display:flex; justify-content:space-between; padding: 8px 0; border-bottom: 1px solid var(--border);"><span>' + names[k].charAt(0).toUpperCase() + names[k].slice(1) + '</span><strong>' + cleFmt(CLE[k][x]) + ' years</strong></div>';
+  });
+  document.getElementById('cle-rows').innerHTML = rows ? '<p style="font-size:0.85rem; color: var(--brown-light); margin: 8px 0 4px;">Same age, other groups in the study:</p>' + rows : '';
+  var q = CLE_Q[x], risk = '';
+  if (q !== null) {
+    risk = 'Of all the cats in the study that reached this age, about ' + Math.round(q * 100) + '% died before their next birthday';
+    if (q >= 0.05) risk += ' (roughly 1 in ' + Math.round(1 / q) + ')';
+    risk += '.';
+  }
+  document.getElementById('cle-risk').textContent = risk;
+  var out = '';
+  var b = CLE_B[br];
+  if (b) {
+    out = '<p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;"><strong>' + b[0] + ':</strong> life expectancy at birth of ' + b[1].toFixed(1) + ' years (likely range ' + b[2].toFixed(1) + '–' + b[3].toFixed(1) + '), from ' + b[4] + ' cats.';
+    if (b[4] < 50) out += ' That is a small sample, so the true figure could be well above or below it.';
+    if (x >= b[1]) out += ' Your cat has already passed that average, which is common: an average at birth includes kittens and young cats that died early, and a cat that has reached ' + x + ' has survived those risks.';
+    out += ' The study didn\'t publish age-by-age tables for single breeds, so the figures above use the table for all purebred cats.</p>';
+  }
+  document.getElementById('cle-breed-out').innerHTML = out;
+  var r = document.getElementById('cle-result');
+  r.classList.add('show');
+  document.getElementById('cle-pdf').style.display = 'block';
+  r.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+</script>

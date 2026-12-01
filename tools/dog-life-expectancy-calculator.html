@@ -1,0 +1,297 @@
+---
+layout: tool
+title: "Dog Life Expectancy Calculator — Remaining Years by Age and Breed"
+description: "See how many more years dogs of your dog's age lived on average in a UK life-table study of 30,563 dogs, with breed figures from two large studies and why they sometimes disagree."
+permalink: /tools/dog-life-expectancy-calculator.html
+last_modified_at: 2026-12-01
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Dog Life Expectancy Calculator",
+  "url": "https://petpawcalc.com/tools/dog-life-expectancy-calculator.html",
+  "description": "A free calculator that shows the average further years lived by UK dogs at each age (Teng et al. 2022 life tables), the chance of dying before the next birthday, and breed life expectancy and median lifespan figures from two large UK studies.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "PetPawCalc",
+    "url": "https://petpawcalc.com"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long do dogs live on average?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on which large study you look at. A UK life-table study of 30,563 dogs that died between 2016 and 2020 under veterinary care (Teng and colleagues, 2022) put life expectancy at birth at 11.2 years. A larger UK study of 584,734 dogs from 18 data sources (McMillan and colleagues, 2024) found a median lifespan of 12.5 years. The first is an average and the second a midpoint, and they drew on different records, so both are reasonable answers to slightly different questions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the expected age go up as my dog gets older?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because a dog that has already reached a given age has survived everything that can end a life earlier. In the 2022 life tables, a newborn puppy's life expectancy was 11.2 years in total, but a dog that had reached 10 could expect about 3.3 more years, or roughly 13.3 in total, and a dog that had reached 14 about 1.5 more, roughly 15.5 in total."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which dog breeds live the longest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the 2024 study of 155 breeds, the longest median lifespans included the Lancashire Heeler (15.4 years), Tibetan Spaniel (15.2), Shiba Inu (14.6) and Papillon (14.5). Among the 18 breeds in the 2022 life tables, the Jack Russell Terrier had the longest life expectancy at birth (12.7 years). The shortest included the Caucasian Shepherd Dog (5.4 median) in the 2024 study and the French Bulldog (4.5 life expectancy at birth) in the 2022 study."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do neutered dogs live longer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the 2022 UK life tables, neutered dogs had a longer life expectancy at birth than dogs that weren't neutered: 11.98 versus 10.50 years for females and 11.49 versus 10.58 for males. The authors say these results should be interpreted with great caution, because neutering may go along with other things, such as how closely a dog's care is managed. It doesn't show that neutering itself adds years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do these figures apply to dogs in the US?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not directly. Both studies used UK records, and the authors note that breed mix, veterinary care and euthanasia practices differ between countries. The broad patterns, such as small breeds outliving giant ones and the rising expected age of older dogs, are useful anywhere, but the exact numbers may differ."
+      }
+    }
+  ]
+}
+</script>
+<div class="tool-page">
+  <div class="tool-page-header">
+    <h1>🐕 Dog Life Expectancy Calculator</h1>
+    <p>Enter your dog's age, and breed if it's listed, to see how many more years dogs that age lived on average in two large UK studies, and what the breed data show.</p>
+  </div>
+
+  <div class="tool-box">
+    <div class="form-group">
+      <label for="dle-age">Dog's age (completed years)</label>
+      <select id="dle-age" style="width: 100%; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.95rem; background: var(--white); color: var(--brown);">
+        <option value="0">Under 1 year</option><option value="1">1 year</option><option value="2">2 years</option><option value="3">3 years</option><option value="4">4 years</option><option value="5">5 years</option><option value="6">6 years</option><option value="7">7 years</option><option value="8">8 years</option><option value="9">9 years</option><option value="10">10 years</option><option value="11">11 years</option><option value="12">12 years</option><option value="13">13 years</option><option value="14">14 years</option><option value="15">15 years</option><option value="16">16 years</option><option value="17">17 years</option><option value="18">18 years</option><option value="19">19 years</option><option value="20">20 years or older</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="dle-breed">Breed (optional)</label>
+      <select id="dle-breed" style="width: 100%; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.95rem; background: var(--white); color: var(--brown);">
+        <option value="">Not listed / not sure</option>
+        <optgroup label="Breed not listed: choose a size">
+          <option value="size_small">Small breed</option>
+          <option value="size_medium">Medium breed</option>
+          <option value="size_large">Large breed</option>
+        </optgroup>
+        <optgroup label="Breeds with published figures">
+          <option value="affenpinscher">Affenpinscher</option><option value="american_bulldog">American Bulldog</option><option value="beagle">Beagle</option><option value="bloodhound">Bloodhound</option><option value="border_collie">Border Collie</option><option value="border_terrier">Border Terrier</option><option value="boxer">Boxer</option><option value="bulldog">Bulldog (English)</option><option value="cane_corso">Cane Corso</option><option value="caucasian">Caucasian Shepherd Dog</option><option value="cavalier">Cavalier King Charles Spaniel</option><option value="chihuahua">Chihuahua</option><option value="cocker">Cocker Spaniel</option><option value="crossbred">Crossbred / mixed breed</option><option value="french_bulldog">French Bulldog</option><option value="gsd">German Shepherd Dog</option><option value="golden">Golden Retriever</option><option value="husky">Husky</option><option value="italian_greyhound">Italian Greyhound</option><option value="jrt">Jack Russell Terrier</option><option value="labrador">Labrador Retriever</option><option value="lakeland">Lakeland Terrier</option><option value="lancashire">Lancashire Heeler</option><option value="mastiff">Mastiff</option><option value="mini_dachshund">Miniature Dachshund</option><option value="neapolitan">Neapolitan Mastiff</option><option value="papillon">Papillon</option><option value="presa">Presa Canario</option><option value="pug">Pug</option><option value="st_bernard">Saint Bernard</option><option value="schipperke">Schipperke</option><option value="shiba">Shiba Inu</option><option value="shih_tzu">Shih Tzu</option><option value="springer">Springer Spaniel</option><option value="staffy">Staffordshire Bull Terrier</option><option value="tibetan_spaniel">Tibetan Spaniel</option><option value="yorkie">Yorkshire Terrier</option>
+        </optgroup>
+      </select>
+    </div>
+    <button class="btn-calculate" onclick="calcDogLE()">Show Life Expectancy →</button>
+
+    <div class="result-box" id="dle-result">
+      <div class="print-header">
+        <span class="print-logo">🐾 PetPawCalc</span>
+        <span class="print-date" id="dle-date"></span>
+      </div>
+      <div style="text-align:center; margin-bottom: 12px;">
+        <div style="font-size: 0.9rem; color: var(--brown-mid);" id="dle-label"></div>
+        <div style="font-size: 2rem; font-weight: 700; color: var(--brown);" id="dle-years"></div>
+        <div style="font-size: 0.9rem; color: var(--brown-mid);" id="dle-total"></div>
+      </div>
+      <p id="dle-risk" style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;"></p>
+      <div id="dle-breed-out"></div>
+      <div class="le-note le-tip"><span>ℹ️</span><span>These are population averages from UK veterinary and breed records, not a forecast for one dog. Health, weight and care move an individual dog well above or below them.</span></div>
+      <button class="pdf-btn" id="dle-pdf" onclick="doPrint('dle-date')">🖨️ Save as PDF</button>
+    </div>
+  </div>
+
+  <div class="disclaimer-box" style="margin-top: 40px;">
+    ⚕️ This tool reports published study averages. It can't account for your dog's health, and it isn't a prognosis. Your vet is the right person to ask about a specific illness.
+  </div>
+
+  <div class="no-print" style="margin-top: 48px;">
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px;">How the Calculator Works</h2>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The main figure comes from a life table: a record of how many dogs died in each year of age, built from the clinical records of 30,563 UK dogs that died between 2016 and 2020 (Teng and colleagues, 2022, VetCompass). For each age it gives the average number of further years lived by dogs that reached that age. The tool uses the row for your dog's completed years.</p>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The life table covers all dogs together. The study published separate tables for 18 breeds, but only their figures at birth are in the main paper, so the breed section shows those, together with breed medians from a second study (McMillan and colleagues, 2024) of 584,734 dogs. It doesn't combine your dog's age with a breed figure, because that would need the breed tables themselves.</p>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">Remaining Years by Age</h2>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">From the 2022 UK life table for all dogs:</p>
+    <div class="table-wrapper" style="margin-bottom: 20px;">
+    <table style="width:100%; border-collapse: collapse; font-size: 0.9rem;">
+      <thead><tr><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Age reached</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Average further years</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Expected age</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Died before next birthday</th></tr></thead>
+      <tbody>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Birth</td><td style="padding: 8px 10px; border: 1px solid var(--border);">11.2 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 11.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">2%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">2 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">9.6 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 11.6</td><td style="padding: 8px 10px; border: 1px solid var(--border);">2%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">4 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7.9 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 11.9</td><td style="padding: 8px 10px; border: 1px solid var(--border);">2%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">6 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">6.2 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 12.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">3%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">8 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">4.6 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 12.6</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">10 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">3.3 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 13.3</td><td style="padding: 8px 10px; border: 1px solid var(--border);">13%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">12 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">2.2 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 14.2</td><td style="padding: 8px 10px; border: 1px solid var(--border);">24%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">14 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">1.5 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 15.5</td><td style="padding: 8px 10px; border: 1px solid var(--border);">42%</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">16 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">1.0 years</td><td style="padding: 8px 10px; border: 1px solid var(--border);">about 17.0</td><td style="padding: 8px 10px; border: 1px solid var(--border);">59%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Two things stand out. The expected age keeps rising the longer a dog lives: from 11.2 at birth to about 13.3 for a dog that has reached 10 and about 15.5 for one that has reached 14. And the chance of dying in a given year roughly doubles every two years between ages 6 and 12, from about 3% to about 24%. That steep climb is why vets suggest checkups every six months for senior dogs.</p>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">Why Two Big Studies Disagree on Some Breeds</h2>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">For several breeds the two studies give very different numbers:</p>
+    <div class="table-wrapper" style="margin-bottom: 20px;">
+    <table style="width:100%; border-collapse: collapse; font-size: 0.9rem;">
+      <thead><tr><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Breed</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Life expectancy at birth (2022 life tables)</th><th style="text-align:left; padding: 8px 10px; border: 1px solid var(--border);">Median lifespan (2024 study)</th></tr></thead>
+      <tbody>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Labrador Retriever</td><td style="padding: 8px 10px; border: 1px solid var(--border);">11.8</td><td style="padding: 8px 10px; border: 1px solid var(--border);">13.1</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Border Collie</td><td style="padding: 8px 10px; border: 1px solid var(--border);">12.1</td><td style="padding: 8px 10px; border: 1px solid var(--border);">13.1</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Crossbred</td><td style="padding: 8px 10px; border: 1px solid var(--border);">11.8</td><td style="padding: 8px 10px; border: 1px solid var(--border);">12.0</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Pug</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7.7</td><td style="padding: 8px 10px; border: 1px solid var(--border);">11.6</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">Bulldog (English)</td><td style="padding: 8px 10px; border: 1px solid var(--border);">7.4</td><td style="padding: 8px 10px; border: 1px solid var(--border);">9.8</td></tr>
+        <tr><td style="padding: 8px 10px; border: 1px solid var(--border);">French Bulldog</td><td style="padding: 8px 10px; border: 1px solid var(--border);">4.5</td><td style="padding: 8px 10px; border: 1px solid var(--border);">9.8</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Some of the gap is arithmetic. An average is pulled down by dogs that die young, while a median is the age by which half had died, so the median is usually higher. The rest comes from the data. The life tables used primary-care clinic records only. The 2024 study pooled breed registries, insurers, charities, vet groups and universities. The authors of the life tables also warn that a breed whose popularity has surged recently, like the French Bulldog, has a young population, which inflates early deaths in the figures. Their French Bulldog sample was only 232 dogs. Read any single breed number as a range, not a verdict.</p>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">What Went With Longer Lives in the Data</h2>
+    <ul style="color: var(--brown-mid); line-height: 1.8; padding-left: 20px; margin-bottom: 24px;">
+      <li><strong>Size:</strong> small breeds had a median lifespan of 12.7 years, medium 12.5 and large 11.9 (2024 study).</li>
+      <li><strong>Face shape:</strong> flat-faced (brachycephalic) breeds had a median of 11.2 years, against 12.8 for breeds with a medium-length muzzle (2024 study).</li>
+      <li><strong>Sex:</strong> females had a median of 12.7 years and males 12.4 (2024 study).</li>
+      <li><strong>Purebred or crossbred:</strong> purebreds had a median of 12.7 years and crossbreds 12.0 in the 2024 study, but crossbreds were close to the overall average in the 2022 life tables (11.8 against 11.2).</li>
+    </ul>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">None of these is a cause on its own, and the studies don't record why dogs died. They describe populations, not what will happen to your dog.</p>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 16px; margin-top: 28px;">Using the Number</h2>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The most practical use of a life expectancy figure is planning: when to switch to senior checkups and bloodwork, how to budget for later-life care, and when to start watching quality of life closely. For checkup timing, see the <a href="/tools/dog-vet-visit-scheduler.html">Dog Vet Visit Scheduler</a>; for feeding changes, <a href="/blog/how-much-should-senior-dog-eat/">How Much Should a Senior Dog Eat?</a>; and for the later stages, the <a href="/tools/dog-quality-of-life-calculator.html">Dog Quality of Life Calculator</a>. To convert your dog's age into human years instead, use the <a href="/tools/dog-age-calculator.html">Dog Age Calculator</a>.</p>
+    <p style="color: var(--brown-light); font-size: 0.85rem; line-height: 1.6; margin-bottom: 24px;">Sources: Teng KT, Brodbelt DC, Pegram C, Church DB, O'Neill DG. <a href="https://doi.org/10.1038/s41598-022-10341-6" target="_blank" rel="noopener">Life tables of annual life expectancy and mortality for companion dogs in the United Kingdom</a>. Scientific Reports, 2022; McMillan KM, et al. <a href="https://doi.org/10.1038/s41598-023-50458-w" target="_blank" rel="noopener">Longevity of companion dog breeds: those at risk from early death</a>. Scientific Reports, 2024 (Golden Retriever figure from the Dogs Trust summary of the same study); Royal Veterinary College VetCompass summary of the 2022 study (neutering figures). Full list on our <a href="/sources.html">sources page</a>.</p>
+    <div class="post-cta">
+      <p>How old is your dog in human years? → <a href="/tools/dog-age-calculator.html">Dog Age Calculator</a></p>
+    </div>
+    <div class="post-cta">
+      <p>Caring for an older dog? → <a href="/tools/dog-quality-of-life-calculator.html">Dog Quality of Life Calculator</a></p>
+    </div>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 12px; margin-top: 28px;">Frequently Asked Questions</h2>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">How long do dogs live on average?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">It depends on which large study you look at. A UK life-table study of 30,563 dogs that died between 2016 and 2020 under veterinary care (Teng and colleagues, 2022) put life expectancy at birth at 11.2 years. A larger UK study of 584,734 dogs from 18 data sources (McMillan and colleagues, 2024) found a median lifespan of 12.5 years. The first is an average and the second a midpoint, and they drew on different records, so both are reasonable answers to slightly different questions.</p>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">Why does the expected age go up as my dog gets older?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Because a dog that has already reached a given age has survived everything that can end a life earlier. In the 2022 life tables, a newborn puppy's life expectancy was 11.2 years in total, but a dog that had reached 10 could expect about 3.3 more years, or roughly 13.3 in total, and a dog that had reached 14 about 1.5 more, roughly 15.5 in total.</p>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">Which dog breeds live the longest?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">In the 2024 study of 155 breeds, the longest median lifespans included the Lancashire Heeler (15.4 years), Tibetan Spaniel (15.2), Shiba Inu (14.6) and Papillon (14.5). Among the 18 breeds in the 2022 life tables, the Jack Russell Terrier had the longest life expectancy at birth (12.7 years). The shortest included the Caucasian Shepherd Dog (5.4 median) in the 2024 study and the French Bulldog (4.5 life expectancy at birth) in the 2022 study.</p>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">Do neutered dogs live longer?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">In the 2022 UK life tables, neutered dogs had a longer life expectancy at birth than dogs that weren't neutered: 11.98 versus 10.50 years for females and 11.49 versus 10.58 for males. The authors say these results should be interpreted with great caution, because neutering may go along with other things, such as how closely a dog's care is managed. It doesn't show that neutering itself adds years.</p>
+    <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">Do these figures apply to dogs in the US?</h3>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Not directly. Both studies used UK records, and the authors note that breed mix, veterinary care and euthanasia practices differ between countries. The broad patterns, such as small breeds outliving giant ones and the rising expected age of older dogs, are useful anywhere, but the exact numbers may differ.</p>
+  </div>
+</div>
+
+<style>
+.print-header {
+  display: none;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--orange);
+}
+.print-logo { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--orange); }
+.print-date  { font-size: 0.8rem; color: var(--brown-mid); }
+.pdf-btn {
+  display: none;
+  margin-top: 16px;
+  width: 100%;
+  padding: 11px 16px;
+  background: transparent;
+  border: 1.5px solid var(--orange);
+  color: var(--orange);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: all 0.15s ease;
+}
+.pdf-btn:hover { background: var(--orange); color: white; }
+.le-note {
+  display: flex; gap: 10px;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 8px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.le-warn { background: #fdf2f2; border-left: 3px solid #e74c3c; color: #7b1c1c; }
+.le-tip  { background: #fef9e7; border-left: 3px solid #f39c12; color: #7a5c00; }
+@media print {
+  .site-header, .site-footer, .nav-mobile      { display: none !important; }
+  .tool-page-header, .pdf-btn, .btn-calculate  { display: none !important; }
+  .post-cta, .disclaimer-box, .no-print        { display: none !important; }
+  .form-group                                  { display: none !important; }
+  .tool-box {
+    box-shadow: none !important; border: none !important;
+    background: none !important; padding: 0 !important; margin: 0 !important;
+  }
+  .result-box  { box-shadow: none !important; }
+  .print-header { display: flex !important; }
+  html, body { height: auto !important; padding: 0 !important; margin: 0 !important; }
+  body, main, .main-content, .page-wrapper { padding: 0 !important; margin: 0 !important; }
+  .tool-page { padding: 32px 48px !important; margin: 0 !important; height: auto !important; }
+  .result-box { page-break-inside: avoid; }
+}
+</style>
+<script>
+function doPrint(dateId) {
+  document.getElementById(dateId).textContent =
+    new Date().toLocaleDateString("en-US", {year:"numeric", month:"long", day:"numeric"});
+  window.print();
+}
+</script>
+<script>
+var DLE_E = [11.23, 10.41, 9.58, 8.73, 7.87, 7.02, 6.18, 5.37, 4.61, 3.91, 3.28, 2.71, 2.23, 1.79, 1.46, 1.19, 0.99, 0.87, 0.72, 0.59, 0.46];
+var DLE_Q = [0.017, 0.016, 0.016, 0.017, 0.02, 0.024, 0.033, 0.047, 0.069, 0.096, 0.134, 0.188, 0.244, 0.336, 0.417, 0.515, 0.593, 0.63, 0.683, 0.772, null];
+var DLE_T = {"american_bulldog": [7.79, 7.16, 8.33, 129, "10–11"], "beagle": [9.85, 9.17, 10.24, 172, "12–13"], "border_collie": [12.1, 11.85, 12.33, 942, "13–14"], "boxer": [10.04, 9.85, 10.21, 836, "10–11"], "bulldog": [7.39, 7.08, 7.69, 478, "9–10"], "cavalier": [10.45, 10.26, 10.62, 867, "11–12"], "chihuahua": [7.91, 7.48, 8.39, 458, "15–16"], "cocker": [11.31, 11.13, 11.53, 1073, "12–13"], "crossbred": [11.82, 11.72, 11.92, 6511, "14–15"], "french_bulldog": [4.53, 4.14, 5.01, 232, "10–11"], "gsd": [10.16, 10.0, 10.37, 1110, "11–12"], "husky": [9.53, 8.71, 9.88, 154, "12–13"], "jrt": [12.72, 12.53, 12.9, 1620, "14–15"], "labrador": [11.77, 11.67, 11.89, 2500, "12–13"], "pug": [7.65, 6.99, 8.2, 197, "11–12"], "shih_tzu": [11.05, 10.73, 11.4, 638, "13–14"], "springer": [11.92, 11.69, 12.13, 790, "12–13"], "staffy": [11.33, 11.19, 11.48, 2364, "13–14"], "yorkie": [12.54, 12.3, 12.77, 1042, "14–15"]};
+var DLE_M = {"affenpinscher": 9.3, "bloodhound": 9.3, "border_collie": 13.1, "border_terrier": 14.2, "bulldog": 9.8, "cane_corso": 8.1, "caucasian": 5.4, "crossbred": 12.0, "french_bulldog": 9.8, "golden": 13.2, "italian_greyhound": 14.0, "labrador": 13.1, "lakeland": 14.2, "lancashire": 15.4, "mastiff": 9.0, "mini_dachshund": 14.0, "neapolitan": 9.3, "papillon": 14.5, "presa": 7.7, "pug": 11.6, "st_bernard": 9.3, "schipperke": 14.2, "shiba": 14.6, "tibetan_spaniel": 15.2, "size_small": 12.7, "size_medium": 12.5, "size_large": 11.9};
+function dleFmt(n) { return (Math.round(n * 10) / 10).toFixed(1); }
+function calcDogLE() {
+  var x = parseInt(document.getElementById('dle-age').value, 10);
+  var bsel = document.getElementById('dle-breed');
+  var b = bsel.value;
+  var e = DLE_E[x];
+  document.getElementById('dle-label').textContent = x === 0 ? 'Life expectancy at birth, all UK dogs' : 'Average further years for dogs that reached ' + x + (x === 20 ? ' or older' : '') + ' (all UK dogs)';
+  document.getElementById('dle-years').textContent = dleFmt(e) + ' years';
+  document.getElementById('dle-total').textContent = x === 0 ? '' : 'An expected age of about ' + dleFmt(x + e);
+  var q = DLE_Q[x], risk = '';
+  if (q !== null) {
+    var pct = Math.round(q * 100);
+    risk = 'Of the dogs in the study that reached this age, about ' + pct + '% died before their next birthday';
+    if (q >= 0.05) risk += ' (roughly 1 in ' + Math.round(1 / q) + ')';
+    risk += '.';
+  }
+  document.getElementById('dle-risk').textContent = risk;
+  var out = '';
+  if (b) {
+    var name = bsel.options[bsel.selectedIndex].text;
+    var t = DLE_T[b], m = DLE_M[b];
+    out += '<h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">' + name + '</h3><ul style="color: var(--brown-mid); line-height: 1.7; padding-left: 20px; margin-bottom: 12px;">';
+    if (t) out += '<li>Life expectancy at birth: <strong>' + t[0].toFixed(2) + ' years</strong> (95% range ' + t[1].toFixed(2) + '–' + t[2].toFixed(2) + ', from ' + t[3].toLocaleString('en-US') + ' dogs) in the VetCompass life tables (Teng and colleagues, 2022). Remaining life expectancy first fell to about 1.5 years in the ' + t[4] + ' age interval.</li>';
+    if (m) out += '<li>Median lifespan: <strong>' + m.toFixed(1) + ' years</strong> in the breed longevity study (McMillan and colleagues, 2024)' + (b.indexOf('size_') === 0 ? ', for all breeds of this size' : '') + '. Half the dogs lived longer than this.</li>';
+    out += '</ul>';
+    if (m && x >= m) out += '<p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Your dog has already reached the median for this group, which means it has outlived at least half of the dogs in it. The all-dog figure above is the better guide to the years ahead.</p>';
+    if (t && m && Math.abs(t[0] - m) >= 1.5) out += '<p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The two studies differ a lot for this breed. The section below the calculator explains why.</p>';
+  }
+  document.getElementById('dle-breed-out').innerHTML = out;
+  var r = document.getElementById('dle-result');
+  r.classList.add('show');
+  document.getElementById('dle-pdf').style.display = 'block';
+  r.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+</script>
