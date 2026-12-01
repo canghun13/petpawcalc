@@ -19,6 +19,7 @@ faqs:
     a: "No. Zenrelia is labeled for dogs at least 12 months old, the same as Apoquel. It also shouldn't be used in dogs with serious infections. Cytopoint, an injection, doesn't have the same age restriction."
   - q: "What are the side effects of Zenrelia?"
     a: "The most common are vomiting, diarrhea, nausea, reduced appetite and tiredness. Less common effects reported include urinary tract, skin or ear infections, lower white blood cell counts, raised liver values and weight gain. In the comparison trial, side effects were about as frequent as with Apoquel."
+last_modified_at: 2026-12-01
 ---
 
 Zenrelia (ilunocitinib) is the newest daily tablet for itchy, allergic dogs. The FDA approved it in September 2024, and it works on the same family of itch signals (JAK enzymes) as Apoquel, which has been the go-to allergy tablet for over a decade.
@@ -112,6 +113,7 @@ The most common are vomiting, diarrhea, nausea, reduced appetite and tiredness. 
 
 ## Related Articles
 
+- [Dog Allergy Testing Cost](/blog/dog-allergy-testing-cost/) — when testing and immunotherapy make sense
 - [Apoquel vs Cytopoint Cost: Which Is Cheaper Depends on Your Dog's Weight](/blog/apoquel-vs-cytopoint-cost/)
 - [Pet Itch Score Tracker](/tools/pet-itch-score-tracker.html)
 - [Flea & Tick Prevention Cost](/blog/flea-tick-prevention-cost/) — flea allergy is a common cause of itch

@@ -19,6 +19,7 @@ faqs:
     a: "Apoquel is labeled only for dogs at least 12 months old and at least 3 kg. Cytopoint doesn't have the same age restriction, which is one reason vets often use it for younger dogs. Zenrelia, a newer once-daily tablet, is also labeled for dogs 12 months and older."
   - q: "What is Zenrelia, and how does it compare?"
     a: "Zenrelia (ilunocitinib) is a once-daily tablet approved by the FDA in September 2024 for allergic and atopic itch in dogs 12 months and older. It works on similar pathways to Apoquel. Its label carries a boxed warning that dogs may not respond adequately to vaccines, so it should be stopped at least 28 days to 3 months before vaccination and not restarted until at least 28 days after. An earlier warning about fatal vaccine-induced disease was later removed."
+last_modified_at: 2026-12-01
 ---
 
 Apoquel and Cytopoint are the two allergy treatments vets prescribe most for itchy dogs, and once a dog is on one of them, it's often for months or years. Over that time, the price difference can add up to more than a thousand dollars.
@@ -126,6 +127,7 @@ Zenrelia (ilunocitinib) is a once-daily tablet approved by the FDA in September 
 
 ## Related Articles
 
+- [Dog Allergy Testing Cost](/blog/dog-allergy-testing-cost/) — what testing and allergy shots cost against lifelong medication
 - [Pet Itch Score Tracker](/tools/pet-itch-score-tracker.html) — score itch at home to see when treatment wears off
 - [Zenrelia vs Apoquel Cost](/blog/zenrelia-vs-apoquel-cost/) — the once-daily alternative and its vaccine rule
 - [Elimination Diet Trial Planner](/tools/elimination-diet-trial-planner.html)

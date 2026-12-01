@@ -12,11 +12,12 @@ faqs:
   - q: "When should a dog with a heart murmur start pimobendan?"
     a: "Under the ACVIM staging system used by veterinary cardiologists, pimobendan is recommended once mitral valve disease has enlarged the heart past set measurements, called stage B2, even if the dog has no symptoms. In the EPIC trial, dogs at this stage given pimobendan went a median of about 15 months longer before heart failure or cardiac death than dogs given a placebo. There is no equivalent evidence for starting it earlier, in stage B1, when the heart is not yet enlarged."
   - q: "How much does it cost to check a dog's heart murmur?"
-    a: "Published price ranges are roughly $200–$500 for a first cardiology consultation, $300–$800 for an echocardiogram, and $125–$350 for chest X-rays. Many clinics bundle the consultation and echocardiogram. If heart medication is started, pimobendan typically costs about $30–$80 a month for small and medium dogs and more for large dogs, because it is dosed by weight."
+    a: "Published price ranges are roughly $200–$500 for a first cardiology consultation, $300–$800 for an echocardiogram, and $125–$350 for chest X-rays. Many clinics bundle the consultation and echocardiogram. If heart medication is started, pimobendan costs about $40–$85 a month for dogs up to about 10 kg at online pharmacy list prices, and more for larger dogs, because it is dosed by weight."
   - q: "How long can a dog live with a heart murmur?"
     a: "It depends on the stage, not the murmur. Many dogs with mitral valve disease and a normal-sized heart live for years without ever developing heart failure. In the EPIC trial, which studied dogs whose hearts were already enlarged, the dogs given pimobendan went a median of about 41 months before heart failure or cardiac death. Once heart failure develops, outlook depends heavily on how well it responds to treatment."
   - q: "What should I watch for at home if my dog has a murmur?"
     a: "The single most useful home check is the sleeping breathing rate: count breaths while your dog is asleep, and contact your vet if it stays consistently above about 30 a minute. Also watch for tiring more easily on walks, a new cough, restlessness at night, or fainting. Laboured breathing, pale or bluish gums or collapse are emergencies."
+last_modified_at: 2026-12-01
 ---
 
 Hearing that your dog has a heart murmur is unsettling, and the first number you're usually given — the grade — is the one that matters least for deciding what to do next.
@@ -82,7 +83,7 @@ Published US price ranges:
 | Echocardiogram (heart ultrasound) | $300–$800 |
 | Chest X-rays | $125–$350 |
 | Recheck echocardiogram (stage B1, every 6–12 months) | Similar to the first echo; ask about recheck pricing |
-| Pimobendan | About $30–$80 a month for small and medium dogs; more for large dogs |
+| Pimobendan | About $40–$85 a month for dogs up to about 10 kg at online pharmacy list prices; more for larger dogs ([cost by weight](/blog/vetmedin-pimobendan-cost-for-dogs/)) |
 | Diuretic such as furosemide (stage C) | About $10–$30 a month |
 
 Many specialist clinics price the consultation and echocardiogram together. Pimobendan is dosed by body weight, so its monthly cost scales with the dog. A Chihuahua and a 60-lb dog on the same drug can have very different bills.
@@ -118,7 +119,7 @@ Ask about checking the heart's size. Veterinary cardiology guidance strongly rec
 Under the ACVIM staging system used by veterinary cardiologists, pimobendan is recommended once mitral valve disease has enlarged the heart past set measurements, called stage B2, even if the dog has no symptoms. In the EPIC trial, dogs at this stage given pimobendan went a median of about 15 months longer before heart failure or cardiac death than dogs given a placebo. There is no equivalent evidence for starting it earlier, in stage B1, when the heart is not yet enlarged.
 
 **How much does it cost to check a dog's heart murmur?**
-Published price ranges are roughly $200–$500 for a first cardiology consultation, $300–$800 for an echocardiogram, and $125–$350 for chest X-rays. Many clinics bundle the consultation and echocardiogram. If heart medication is started, pimobendan typically costs about $30–$80 a month for small and medium dogs and more for large dogs, because it is dosed by weight.
+Published price ranges are roughly $200–$500 for a first cardiology consultation, $300–$800 for an echocardiogram, and $125–$350 for chest X-rays. Many clinics bundle the consultation and echocardiogram. If heart medication is started, pimobendan costs about $40–$85 a month for dogs up to about 10 kg at online pharmacy list prices, and more for larger dogs, because it is dosed by weight.
 
 **How long can a dog live with a heart murmur?**
 It depends on the stage, not the murmur. Many dogs with mitral valve disease and a normal-sized heart live for years without ever developing heart failure. In the EPIC trial, which studied dogs whose hearts were already enlarged, the dogs given pimobendan went a median of about 41 months before heart failure or cardiac death. Once heart failure develops, outlook depends heavily on how well it responds to treatment.
@@ -128,6 +129,7 @@ The single most useful home check is the sleeping breathing rate: count breaths 
 
 ## Related Articles
 
+- [Vetmedin (Pimobendan) Cost for Dogs](/blog/vetmedin-pimobendan-cost-for-dogs/) — monthly price by weight
 - [Sleeping Respiratory Rate Counter](/tools/sleeping-respiratory-rate-counter.html) — the daily home check, with a log for your vet
 - [Cat Heart Murmur: What It Does and Doesn't Mean](/blog/cat-heart-murmur-what-it-means/) — why cats are a different story
 - [How Often Should You Take Your Dog to the Vet?](/blog/how-often-vet-visits-dog-cost-by-age/) — where murmurs usually get picked up

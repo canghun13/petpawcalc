@@ -17,7 +17,7 @@ faqs:
     a: "Young kittens should gain weight every day — the ASPCA's chart works on roughly half an ounce (about 14 g) a day. A kitten that stops gaining or loses weight should see a vet promptly, because young kittens have little reserve. Intestinal parasites, not getting enough food and illness are among the causes a vet will check."
   - q: "Can a kitten be overweight?"
     a: "Yes. VCA notes that eating more calories than needed for growth leads to excess body fat and can cause obesity by adulthood, and that free-feeding raises the risk. Measured portions, split into three or four small meals, make intake easier to control."
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 ---
 
 "My kitten weighs 3 pounds — is that normal?" It depends on age, and a little on breed. In the first two months kittens follow a fairly predictable curve; after that the most useful checks are a simple rule of thumb, a steady upward trend and the kitten's body condition.
@@ -48,14 +48,16 @@ From two months on, there's no standard weekly chart, but two guides cover most 
 - **The pound-a-month rule.** The ASPCA's guide to aging kittens says healthy kittens weigh **about 1 pound for every month of age** — roughly 2 lbs at 2 months, 3 lbs at 3 months and 4 lbs at 4 months.
 - **The growth curve flattens.** VCA Hospitals' veterinary nutritionists say kittens approach **about 80% of adult size at around 30 weeks** (roughly 7 months), reach **adult body size at about 40 weeks** and are **mature at 10–12 months**.
 
-| Age | Rough guide | Source |
-|---|---|---|
-| 8 weeks | About 2 lbs (835–925 g) | ASPCA, Alley Cat Allies |
-| 3 months | About 3 lbs | ASPCA rule of thumb |
-| 4 months | About 4 lbs | ASPCA rule of thumb |
-| About 30 weeks (7 months) | About 80% of adult size | VCA |
-| About 40 weeks (9 months) | Adult body size | VCA |
-| 10–12 months | Mature; most domestic shorthairs weigh about 8–12 lbs as adults | VCA, PetMD |
+| Age | Rough guide | In kg | Source |
+|---|---|---|---|
+| 8 weeks | About 2 lbs (835–925 g) | about 0.85–0.9 kg | ASPCA, Alley Cat Allies |
+| 3 months | About 3 lbs | about 1.4 kg | ASPCA rule of thumb |
+| 4 months | About 4 lbs | about 1.8 kg | ASPCA rule of thumb |
+| 5 months | About 5 lbs, if the rule still holds | about 2.3 kg | ASPCA rule of thumb, less reliable from here |
+| 6 months | About 6 lbs, if the rule still holds | about 2.7 kg | ASPCA rule of thumb, less reliable from here |
+| About 30 weeks (7 months) | About 80% of adult size — roughly 6.5–9.5 lbs for a cat heading for 8–12 lbs, if weight tracks size | about 2.9–4.4 kg | VCA (the weight range is our arithmetic) |
+| About 40 weeks (9 months) | Adult body size | — | VCA |
+| 10–12 months | Mature; most domestic shorthairs weigh about 8–12 lbs as adults | about 3.6–5.4 kg | VCA, PetMD |
 
 The pound-a-month rule stops working as a kitten nears adult size, and it was never meant for large breeds. For a more precise check, VCA recommends the **WALTHAM kitten growth charts**, which plot a kitten's weight against age percentile curves, much like a child's growth chart.
 

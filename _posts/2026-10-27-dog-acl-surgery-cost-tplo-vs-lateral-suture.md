@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Dog ACL Surgery Cost: TPLO vs Lateral Suture vs No Surgery — and Why You Should Budget for the Other Knee"
+title: "TPLO Surgery Cost for Dogs vs Lateral Suture vs No Surgery — and Why to Budget for the Other Knee"
 description: "TPLO usually costs about $2,800–$6,400 per knee and a lateral suture about $750–$3,200. What the research says about which dogs do well without surgery, why size matters, and how often the second knee goes too."
 category: Pet Costs
 date: 2026-10-27
@@ -19,6 +19,7 @@ faqs:
     a: "Usually about 8 to 12 weeks of strict activity restriction, with rechecks and X-rays every 4 to 6 weeks to confirm the bone is healing. Leash walks are gradually lengthened over that time. Rehabilitation exercises, at home or with a rehab therapist, are commonly recommended to rebuild muscle."
   - q: "Does pet insurance cover ACL surgery?"
     a: "Accident-and-illness policies often do, but torn cruciate ligaments are commonly treated as a bilateral condition. Most policies won't cover a bilateral condition diagnosed before coverage began, which means a dog that tore one knee before you bought the policy may also be excluded for the other knee. Some insurers also have longer waiting periods for orthopedic problems, so check the policy wording."
+last_modified_at: 2026-12-01
 ---
 
 A torn cranial cruciate ligament (CCL) — usually called a torn ACL in dogs — is one of the most common reasons dogs need orthopedic surgery, and one of the most expensive decisions owners face. Quotes often range from under $1,000 to more than $6,000 per knee, and vets may offer two or three very different options.
@@ -88,7 +89,22 @@ The [Dog Mobility & Arthritis Screening](/tools/dog-mobility-arthritis-screening
 
 ## Insurance and the Second Knee
 
-Accident-and-illness policies often cover cruciate surgery, but torn cruciate ligaments are commonly treated as a **bilateral condition**. Most policies won't cover a bilateral condition diagnosed before coverage began, so a dog that tore one knee before you bought the policy may be excluded for the other knee too. Some insurers also set longer waiting periods for orthopedic problems. Our [Pet Insurance Waiting Period Tracker](/tools/pet-insurance-waiting-period-tracker.html) shows when coverage actually starts.
+Accident-and-illness policies often cover cruciate surgery, but torn cruciate ligaments are commonly treated as a **bilateral condition**. Most policies won't cover a bilateral condition diagnosed before coverage began, so a dog that tore one knee before you bought the policy may be excluded for the other knee too.
+
+Many insurers also set a separate, longer waiting period for knee and other orthopedic problems. Here is what several say on their own websites (checked December 2026; terms can differ by state and policy date):
+
+| Insurer | Cruciate / orthopedic waiting period |
+|---|---|
+| Lemonade | 30 days, including cruciate ligament injuries |
+| Pets Best | 30 days on newer policies; 6 months on older ones |
+| Spot | 14 days |
+| Trupanion | No separate wait listed (30 days for illnesses) |
+| Fetch | 6 months; a vet exam within 180 days of enrolling can waive it for knees |
+| Figo | 6 months; an orthopedic waiver in the first 30 days removes it |
+| MetLife Pet | May be 6 months on some policies |
+| Embrace | Varies by state; an orthopedic exam can shorten it in some states |
+
+Put together with the second-knee figures above, the timing matters more than the premium. Cover bought after the first knee shows signs is unlikely to pay for either knee, and with a 6-month orthopedic wait, cover bought today wouldn't pay for a tear until about half a year from now. For a breed prone to cruciate disease, the useful window is before any limping starts. Our [Pet Insurance Waiting Period Tracker](/tools/pet-insurance-waiting-period-tracker.html) works out the dates for a specific policy.
 
 ## Frequently Asked Questions
 
