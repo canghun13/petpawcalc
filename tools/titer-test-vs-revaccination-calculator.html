@@ -255,6 +255,7 @@ function calculateTiter() {
   const ttTiterCost = parseFloat(document.getElementById('tt-titer').value);
   if (!years || years <= 0) { alert('Please enter the number of years to compare.'); return; }
   if (!ttTiterCost || ttTiterCost <= 0) { alert('Please enter your clinic\'s titer test price, including the blood draw.'); return; }
+  if (pets < 1 || ttVaccineCost <= 0) { alert('Please enter at least one pet and a vaccine price above zero.'); return; }
 
   const revaxCycles = Math.ceil(years / 3);
   const revaxTotal = revaxCycles * ttVaccineCost * pets;

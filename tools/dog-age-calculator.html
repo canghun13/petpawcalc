@@ -169,9 +169,13 @@ function calculateDogAge() {
 
   if (age <= 0.5) {
     humanAge = Math.round(age * 18);
+  } else if (age < 1) {
+    // Between 6 months (about 9) and 1 year (15)
+    humanAge = Math.round(9 + (age - 0.5) / 0.5 * (table[0] - 9));
   } else if (age >= table.length) {
+    // table[i] is the human age at dog age i + 1, so the last entry is age 16
     const lastTwo = table[table.length - 1] - table[table.length - 2];
-    humanAge = table[table.length - 1] + Math.round((age - table.length + 1) * lastTwo);
+    humanAge = table[table.length - 1] + Math.round((age - table.length) * lastTwo);
   } else {
     const low = Math.floor(age);
     const high = Math.ceil(age);

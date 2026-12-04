@@ -272,6 +272,7 @@ function calculateClaim() {
     alert('Please enter a claim amount.');
     return;
   }
+  if (alreadyMet < 0) { alert('The amount already paid toward the deductible can\'t be negative.'); return; }
 
   const remainingDeductible = Math.max(0, deductible - alreadyMet);
   let reimbursement, outOfPocket, deductibleAppliedThisClaim;

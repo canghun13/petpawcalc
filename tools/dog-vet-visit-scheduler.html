@@ -328,6 +328,9 @@ function getAgendaItems(stage, size, healthStatus) {
 function calculateVetSchedule() {
   const ageYears = parseInt(document.getElementById('dog-age-years').value) || 0;
   const ageMonths = parseInt(document.getElementById('dog-age-months').value) || 0;
+  const ageRaw = ['dog-age-years', 'dog-age-months'].map(id => document.getElementById(id).value.trim());
+  if (ageRaw.every(v => v === '')) { alert("Please enter your dog's age."); return; }
+  if (ageYears < 0 || ageMonths < 0) { alert("Age can't be negative."); return; }
   const size = document.getElementById('dog-size-vet').value;
   const lastMonth = document.getElementById('last-visit-month').value;
   const lastYear = document.getElementById('last-visit-year').value;

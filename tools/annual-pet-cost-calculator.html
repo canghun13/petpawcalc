@@ -237,6 +237,9 @@ function doPrint(dateId) {
   window.print();
 }
 function toggleSize() {
+  document.getElementById('result').classList.remove('show');
+  document.getElementById('result-total').textContent = '';
+  document.getElementById('result-breakdown').innerHTML = '';
   document.getElementById('size-group').style.display =
     document.getElementById('pet-type').value === 'dog' ? 'block' : 'none';
 }
@@ -260,7 +263,10 @@ function calculateCost() {
   const size = document.getElementById('pet-size').value;
   const senior = document.getElementById('pet-age-stage').value === 'senior';
   const food = parseFloat(document.getElementById('food').value);
-  if (isNaN(food)) { alert('Please enter your monthly food spend (use 0 to leave it out).'); return; }
+  if (isNaN(food) || food < 0) { alert('Please enter your monthly food spend (use 0 to leave it out).'); return; }
+  if (['groom-visits', 'groom-price', 'board-nights', 'board-rate'].some(id => parseFloat(document.getElementById(id).value) < 0)) {
+    alert('Grooming and boarding figures can\'t be negative. Use 0 to leave them out.'); return;
+  }
 
   const rows = [];
   let total = 0;

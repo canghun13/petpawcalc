@@ -100,7 +100,7 @@ last_modified_at: 2026-11-25
   <div class="tool-box">
     <div class="form-group">
       <label for="pet-type">Pet Type</label>
-      <select id="pet-type">
+      <select id="pet-type" onchange="clearCalResult()">
         <option value="">Select pet</option>
         <option value="dog">Dog</option>
         <option value="cat">Cat</option>
@@ -229,7 +229,14 @@ last_modified_at: 2026-11-25
 </div>
 
 <script>
+function clearCalResult() {
+  document.getElementById('result').classList.remove('show');
+  document.getElementById('result-calories').textContent = '';
+  document.getElementById('result-desc').textContent = '';
+}
+
 function toggleGoalFields() {
+  clearCalResult();
   const isLoss = document.getElementById('goal').value === 'lose';
   document.getElementById('target-weight-group').style.display = isLoss ? 'block' : 'none';
   document.getElementById('life-stage-group').style.display = isLoss ? 'none' : 'block';
@@ -242,8 +249,8 @@ function calculateCalories() {
   const weightLb = parseFloat(document.getElementById('pet-weight').value);
   const goal     = document.getElementById('goal').value;
 
-  if (!petType || !weightLb) {
-    alert('Please fill in all fields.');
+  if (!petType || !weightLb || weightLb <= 0) {
+    alert('Please choose the pet type and enter a weight above zero.');
     return;
   }
 

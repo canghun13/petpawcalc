@@ -235,6 +235,7 @@ function calculateLitterTraining() {
     alert("Please enter your kitten's age in weeks.");
     return;
   }
+  if (cats < 1) { alert('Please enter at least one cat.'); return; }
 
   let stage, desc, boxSize, litterType;
   if (age < 3) {

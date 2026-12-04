@@ -306,6 +306,9 @@ function calculateVaxSchedule() {
   const years = parseInt(document.getElementById('pup-age-years').value) || 0;
   const months = parseInt(document.getElementById('pup-age-months').value) || 0;
   const weeks = parseInt(document.getElementById('pup-age-weeks').value) || 0;
+  const ageRaw = ['pup-age-years', 'pup-age-months', 'pup-age-weeks'].map(id => document.getElementById(id).value.trim());
+  if (ageRaw.every(v => v === '')) { alert("Please enter your dog's age."); return; }
+  if (years < 0 || months < 0 || weeks < 0) { alert("Age can't be negative."); return; }
   const lastCore = document.getElementById('pup-last-core').value;
   const lifestyleSelect = document.getElementById('pup-lifestyle');
   const lifestyle = Array.from(lifestyleSelect.selectedOptions).map(o => o.value);
@@ -404,6 +407,9 @@ function calculateDewormSchedule() {
   const years = parseInt(document.getElementById('pup-age-years').value) || 0;
   const months = parseInt(document.getElementById('pup-age-months').value) || 0;
   const weeks = parseInt(document.getElementById('pup-age-weeks').value) || 0;
+  const ageRaw = ['pup-age-years', 'pup-age-months', 'pup-age-weeks'].map(id => document.getElementById(id).value.trim());
+  if (ageRaw.every(v => v === '')) { alert("Please enter your dog's age."); return; }
+  if (years < 0 || months < 0 || weeks < 0) { alert("Age can't be negative."); return; }
   const totalWeeks = (years * 52) + (months * 4.345) + weeks;
 
   let phase, note;

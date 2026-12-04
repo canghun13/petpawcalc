@@ -262,12 +262,15 @@ function calculateWeight() {
     const weight = parseFloat(document.getElementById('breed-weight').value);
     const key = document.getElementById('breed-name').value;
     const sex = document.getElementById('breed-sex').value;
-    if (!weight || !key || !sex) { alert('Please fill in all fields.'); return; }
+    if (!weight || weight <= 0 || !key || !sex) { alert('Please enter a weight above zero and fill in all fields.'); return; }
     const b = BREEDS[key];
     const [low, high, label] = b[sex];
+    // Where no lower figure is published for this sex, fall back to the female range's lower figure
+    const lowEff = low !== null ? low : b.female[0];
     let status;
-    if (low !== null && weight < low) status = 'Below the usual range for this breed';
+    if (lowEff !== null && weight < lowEff) status = low !== null ? 'Below the usual range for this breed' : 'Below the usual range for this breed (lighter than the typical female range)';
     else if (high !== null && weight > high) status = 'Above the usual range for this breed';
+    else if (low === null && high === null) status = 'No typical range is published for this sex — check body condition';
     else status = 'Within the usual range for this breed';
     resultStatus.textContent = status;
     resultRange.textContent = `Typical adult ${sex} ${b.name}: ${label}`;
@@ -276,7 +279,7 @@ function calculateWeight() {
   } else {
     const weight = parseFloat(document.getElementById('ideal-weight').value);
     const bcs = parseInt(document.getElementById('ideal-bcs').value, 10);
-    if (!weight || !bcs) { alert('Please fill in all fields.'); return; }
+    if (!weight || weight <= 0 || !bcs) { alert('Please enter a weight above zero and choose a score.'); return; }
     if (bcs < 5) {
       resultStatus.textContent = 'Below ideal body condition';
       resultRange.textContent = '';

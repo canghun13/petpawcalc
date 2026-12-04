@@ -3581,3 +3581,19 @@ BH에서 웹 도구 사용 한도로 못 한 것 처리:
 
 **페이지 수**: tools 55 + posts **69** + checklists 16 = **140**.
 **다음 확인**: 키튼 차트 주간 노출(월령표 보강 후), ACL/TPLO 쿼리 순위(제목 변경 후), 발견됨-미색인 13개 크롤 시작 여부, 크롤링됨-미색인 11개 재크롤.
+
+### 세션 BT — 사용자 QA·SEO 점검 결과 반영 (12/4)
+**계산기**
+- dog-age: 0.5–1세 구간 보간 추가(6개월 9 → 1세 15; 기존엔 table[-1]로 NaN), 16세 이상 오프바이원 수정(16세 = 표 마지막 값, 15.9→80, 16→80, 17→84).
+- 체중·나이 0/음수 검증: 칼로리, 고양이·개 체중(3모드), 접종 2개(나이 전부 비면 알림 — 기존엔 0주로 계산), 진료 스케줄러 2개, 이갈이, 항체가(반려동물 수·백신가), 리터 훈련(고양이 수), 보험 청구(이미 낸 공제액), 연간 비용(음수 식비·미용·숙박).
+- cat-weight: 하한 null(메인쿤·러시안블루 수컷)이면 같은 품종 암컷 하한으로 판정, 양쪽 다 null이고 그 이상이면 "No typical range is published for this sex — check body condition".
+- 칼로리 계산기: 감량↔유지 전환·종 변경 시 결과 숨김/비움. 연간 비용: 개↔고양이 전환 시 결과 초기화.
+**SEO/메타**
+- 4개 레이아웃의 title·meta description·og:title/description에 `| escape`(따옴표 들어간 설명 잘림 해결).
+- post.html JSON-LD: `| escape` → `| jsonify`(HTML 엔티티가 JSON 문자열에 그대로 들어가던 문제), Article에 image(ImageObject 1200×630)와 publisher.logo 추가.
+- `_includes/social-meta.html`(og:site_name, og:image 1200×630 + alt, twitter:card summary_large_image, twitter:title/description/image)을 4개 레이아웃 전부에 include. 이미지: `/images/og-default.png`(Playwright로 생성, 브랜드 색), `/images/logo.png`(512×512 발바닥).
+- 홈(`/`)에만 Organization + WebSite JSON-LD(@graph, default.html 조건부).
+- sources.html: AAFP "Getting Your Cat to the Veterinarian" PDF → catvets.com HTML 페이지(같은 내용)로 교체. muni.org Weather Safety Tool PDF는 12/4 확인 시 열려서 유지(링크 체커 봇 차단일 가능성) — 다시 404가 확인되면 대체 출처 없으니 삭제 검토.
+**모바일**: post.html에서 `{{ content | replace: '<table>', '<div class="table-wrapper"><table>' | replace: '</table>', '</table></div>' }}` — 마크다운 표 전부 래핑(포스트에 원시 HTML 표 없음 확인).
+**연락처**: 개인 네이버 메일 유지(사용자 기존 지시). 도메인 메일은 사용자가 Cloudflare Email Routing 등 설정해야 가능, 문의 폼은 Formspree 등 외부 계정 필요 — 사용자 결정 사항.
+**검증**: 로컬 Jekyll 불가(rubygems 403) → python-liquid로 레이아웃 렌더해 152페이지 확인: JSON-LD 280개 파싱 OK·엔티티 0, og:image/twitter:card 누락 0, 포스트 미래핑 표 0, 375px 포스트 70개 넘침 0. JS 테스트 통과. QA ALL CLEAN(qa.py NEW BADGE 규칙은 tools/index.html만 검사하도록 수정 — 홈에는 더 이상 도구 카드 없음).

@@ -322,6 +322,9 @@ function getCatAgendaItems(stage, lifestyle, healthStatus) {
 function calculateCatVetSchedule() {
   const ageYears = parseInt(document.getElementById('cat-age-years').value) || 0;
   const ageMonths = parseInt(document.getElementById('cat-age-months').value) || 0;
+  const ageRaw = ['cat-age-years', 'cat-age-months'].map(id => document.getElementById(id).value.trim());
+  if (ageRaw.every(v => v === '')) { alert("Please enter your cat's age."); return; }
+  if (ageYears < 0 || ageMonths < 0) { alert("Age can't be negative."); return; }
   const lifestyle = document.getElementById('cat-indoor').value;
   const lastMonth = document.getElementById('last-visit-month-cat').value;
   const lastYear = document.getElementById('last-visit-year-cat').value;

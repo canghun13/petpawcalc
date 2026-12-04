@@ -295,6 +295,9 @@ function calculateCatVaxSchedule() {
   const years = parseInt(document.getElementById('kit-age-years').value) || 0;
   const months = parseInt(document.getElementById('kit-age-months').value) || 0;
   const weeks = parseInt(document.getElementById('kit-age-weeks').value) || 0;
+  const ageRaw = ['kit-age-years', 'kit-age-months', 'kit-age-weeks'].map(id => document.getElementById(id).value.trim());
+  if (ageRaw.every(v => v === '')) { alert("Please enter your cat's age."); return; }
+  if (years < 0 || months < 0 || weeks < 0) { alert("Age can't be negative."); return; }
   const lastCore = document.getElementById('kit-last-core').value;
   const lifestyle = document.getElementById('kit-lifestyle').value;
 
@@ -391,6 +394,9 @@ function calculateDewormSchedule() {
   const years = parseInt(document.getElementById('kit-age-years').value) || 0;
   const months = parseInt(document.getElementById('kit-age-months').value) || 0;
   const weeks = parseInt(document.getElementById('kit-age-weeks').value) || 0;
+  const ageRaw = ['kit-age-years', 'kit-age-months', 'kit-age-weeks'].map(id => document.getElementById(id).value.trim());
+  if (ageRaw.every(v => v === '')) { alert("Please enter your cat's age."); return; }
+  if (years < 0 || months < 0 || weeks < 0) { alert("Age can't be negative."); return; }
   const totalWeeks = (years * 52) + (months * 4.345) + weeks;
 
   let phase, note;

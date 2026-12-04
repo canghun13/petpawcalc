@@ -258,6 +258,7 @@ function calculateTeething() {
     alert("Please enter your puppy's age in months and/or weeks.");
     return;
   }
+  if (months < 0 || weeks < 0) { alert("Age can't be negative."); return; }
 
   let currentStage = TEETHING_STAGES[TEETHING_STAGES.length - 1];
   let nextStage = null;
