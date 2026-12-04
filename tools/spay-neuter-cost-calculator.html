@@ -289,10 +289,12 @@ function snRow(a, b) {
 
 function calculateSpayNeuter() {
   const species = document.getElementById('sn-species').value;
+  if (!species) { alert('Please choose dog or cat.'); return; }
   const clinicType = document.getElementById('sn-clinic-type').value;
   const extras = Array.from(document.getElementById('sn-extras').selectedOptions).map(o => o.value);
   const sex = document.getElementById(species === 'dog' ? 'sn-dog-sex' : 'sn-cat-sex').value;
   const weight = parseFloat(document.getElementById('sn-dog-weight').value);
+  if (species === 'dog' && (weight < 0 || weight > 350)) { alert('Please check the dog\'s weight.'); return; }
   const label = `${species === 'dog' ? 'Dog' : 'Cat'} ${sex === 'spay' ? 'spay' : 'neuter'}`;
 
   let surgery, note = '';

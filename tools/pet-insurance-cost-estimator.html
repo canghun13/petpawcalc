@@ -218,6 +218,7 @@ function calculateInsurance() {
   const quote = parseFloat(document.getElementById('quote').value);
   const ded = parseFloat(document.getElementById('deductible').value);
   const reimb = parseFloat(document.getElementById('reimb').value);
+  if (quote < 0 || ded < 0 || reimb < 0 || reimb > 100) { alert('Please check your quote: amounts can\'t be negative and reimbursement is 0–100%.'); return; }
 
   document.getElementById('result-total').textContent = `US average: $${avg.toLocaleString()} a year (about $${Math.round(avg / 12)} a month)`;
   let html = piRow('Average', `${PI_LABEL[cov]} plan for a ${pet}, 2025 (NAPHIA)`);

@@ -253,6 +253,7 @@ function calculatePregnancy() {
   const today = new Date();
   const daysPregnant = Math.floor((today - mating) / (1000 * 60 * 60 * 24));
   const currentWeek = Math.floor(daysPregnant / 7) + 1;
+  if (daysPregnant > 120) { alert('That date is ' + daysPregnant + ' days ago — longer than any pregnancy. Please check the date.'); return; }
 
   document.getElementById('result-main').textContent = `Most likely: ${fmt(due)} – ${fmt(due2)} (days 63–65)`;
   document.getElementById('result-window').textContent = `Normal range: ${fmt(earliest)} – ${fmt(latest)} (days 60–67); call your vet if she hasn't given birth by day 71`;

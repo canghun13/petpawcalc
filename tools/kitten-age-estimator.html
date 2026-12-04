@@ -438,6 +438,7 @@ function stageFor(lo) {
 }
 function gramsFromInput() {
   var v = parseFloat(document.getElementById("kae-weight").value);
+  if (v < 0) { alert("Weight can't be negative, so it was left out of the estimate."); return null; }
   if (!v || v <= 0) { return null; }
   var u = document.getElementById("kae-unit").value;
   return u === "lb" ? v * 453.6 : (u === "oz" ? v * 28.35 : v);

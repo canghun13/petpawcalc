@@ -217,6 +217,7 @@ function calculateWeight() {
     const w = parseFloat(document.getElementById('puppy-weight').value);
     const size = document.getElementById('puppy-size').value;
     if (!age || age <= 0 || !w || w <= 0 || !size) { alert('Please enter an age and weight above zero and choose a size.'); return; }
+    if (w > 250 || age > 24) { alert('Please check the age and weight — this tool is for puppies up to about 24 weeks.'); return; }
     const finish = ` Puppies of this size usually stop growing at ${FINISH[size]}.`;
 
     if (size === 'toy' || size === 'small') {
@@ -252,6 +253,7 @@ function calculateWeight() {
   } else if (type === 'gain') {
     const adultLb = parseFloat(document.getElementById('gain-adult').value);
     if (!adultLb || adultLb <= 0) { alert('Please enter an expected adult weight above zero.'); return; }
+    if (adultLb > 350) { alert('Please check the weight — ' + adultLb + ' lbs is above any normal adult dog weight.'); return; }
     const kg = adultLb * 0.4536;
     const loG = 2 * kg * 7, hiG = 4 * kg * 7;
     const loLb = loG / 453.6, hiLb = hiG / 453.6;
@@ -265,6 +267,7 @@ function calculateWeight() {
     const weight = parseFloat(document.getElementById('adult-weight').value);
     const bcs = parseInt(document.getElementById('adult-bcs').value, 10);
     if (!weight || weight <= 0 || !bcs) { alert('Please enter a weight above zero and choose a score.'); return; }
+    if (weight > 350) { alert('Please check the weight — ' + weight + ' lbs is above any normal dog weight.'); return; }
     if (bcs < 5) {
       resultWeight.textContent = 'Below ideal body condition';
       resultDesc.textContent = `A score of ${bcs} suggests your dog may be underweight. Unexplained weight loss can be a sign of illness, so see your vet before increasing food; they can set a target weight.`;

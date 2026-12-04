@@ -263,6 +263,7 @@ function calculateWeight() {
     const key = document.getElementById('breed-name').value;
     const sex = document.getElementById('breed-sex').value;
     if (!weight || weight <= 0 || !key || !sex) { alert('Please enter a weight above zero and fill in all fields.'); return; }
+    if (weight > 50) { alert('Please check the weight — ' + weight + ' lbs is above any normal weight for a cat.'); return; }
     const b = BREEDS[key];
     const [low, high, label] = b[sex];
     // Where no lower figure is published for this sex, fall back to the female range's lower figure
@@ -280,6 +281,7 @@ function calculateWeight() {
     const weight = parseFloat(document.getElementById('ideal-weight').value);
     const bcs = parseInt(document.getElementById('ideal-bcs').value, 10);
     if (!weight || weight <= 0 || !bcs) { alert('Please enter a weight above zero and choose a score.'); return; }
+    if (weight > 50) { alert('Please check the weight — ' + weight + ' lbs is above any normal weight for a cat.'); return; }
     if (bcs < 5) {
       resultStatus.textContent = 'Below ideal body condition';
       resultRange.textContent = '';

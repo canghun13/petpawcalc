@@ -253,6 +253,7 @@ function calculateCalories() {
     alert('Please choose the pet type and enter a weight above zero.');
     return;
   }
+  if (weightLb > (petType === 'cat' ? 50 : 350)) { alert('Please check the weight — ' + weightLb + ' lbs is above any normal weight for a ' + petType + '.'); return; }
 
   if (goal === 'lose') {
     const targetLb = parseFloat(document.getElementById('target-weight').value);

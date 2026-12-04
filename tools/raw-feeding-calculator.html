@@ -238,6 +238,7 @@ function calculateRawFeeding() {
   const price = parseFloat(document.getElementById('rf-cost').value);
   const model = document.getElementById('rf-model').value;
   if (!lb || lb <= 0 || !kcalLb || kcalLb <= 0) { alert('Please enter the weight and your food\'s calories per pound.'); return; }
+  if (lb > (sp === 'cat' ? 50 : 350)) { alert('Please check the weight — ' + lb + ' lbs is above any normal weight for a ' + (sp === 'cat' ? 'cat' : 'dog') + '.'); return; }
   const rer = 70 * Math.pow(lb * 0.453592, 0.75);
   const f = RF_FACTORS[sp][stage];
   const kLo = rer * f[0], kHi = rer * f[1];

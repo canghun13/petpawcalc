@@ -287,6 +287,7 @@ function calculateHeartworm() {
   const key = document.getElementById("hw-product").value;
   const months = parseInt(document.getElementById("hw-months").value, 10);
   if (!w || w <= 0) { alert("Please enter your dog's weight."); return; }
+  if (w > 350) { alert('Please check the weight — ' + w + ' lbs is above any normal dog weight.'); return; }
   const prod = HW[key];
   const band = prod.bands.find(b => w >= b[0] && w <= b[1]);
   if (!band) { alert("We don't have a published price for " + prod.label + " at that weight. Try another product or ask your vet."); return; }

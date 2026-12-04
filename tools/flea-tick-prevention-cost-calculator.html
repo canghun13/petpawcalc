@@ -211,6 +211,7 @@ function calculateFleaTick() {
   if (species === 'dog') {
     const w = parseFloat(document.getElementById('ft-weight').value);
     if (!w || w <= 0) { alert("Please enter your dog's weight."); return; }
+    if (w > 350) { alert('Please check the weight — ' + w + ' lbs is above any normal dog weight.'); return; }
     for (const p of FT.dog) {
       const b = ftBand(p.bands, w);
       if (!b) { rows.push([p.name, p.covers, 'No price for this weight band']); continue; }

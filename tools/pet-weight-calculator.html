@@ -174,6 +174,7 @@ function calculatePetWeight() {
   const weight = parseFloat(document.getElementById('pw-weight').value);
   const bcs = parseInt(document.getElementById('pw-bcs').value, 10);
   if (!weight || weight <= 0 || !bcs) { alert('Please enter the weight and choose a body condition score.'); return; }
+  if (weight > (sp === 'cat' ? 50 : 350)) { alert('Please check the weight — ' + weight + ' lbs is above any normal weight for a ' + (sp === 'cat' ? 'cat' : 'dog') + '.'); return; }
   const pet = sp === 'cat' ? 'cat' : 'dog';
   const st = document.getElementById('result-status'), rg = document.getElementById('result-range'), ds = document.getElementById('result-desc');
   if (bcs < 4) {

@@ -240,8 +240,11 @@ function toggleDcSpecies() {
 
 function calculateDental() {
   const species = document.getElementById('dc-species').value;
-  const teeth = Math.max(0, parseInt(document.getElementById('dc-teeth-count').value, 10) || 0);
-  const perTooth = Math.max(0, parseFloat(document.getElementById('dc-extract-price').value) || 0);
+  if (!species) { alert('Please choose dog or cat.'); return; }
+  const teethRaw = parseInt(document.getElementById('dc-teeth-count').value, 10) || 0;
+  const priceRaw = parseFloat(document.getElementById('dc-extract-price').value) || 0;
+  if (teethRaw < 0 || priceRaw < 0 || teethRaw > 42) { alert('Please check the number of teeth and the price per tooth.'); return; }
+  const teeth = teethRaw, perTooth = priceRaw;
   const xrays = document.getElementById('dc-xrays').value === 'yes';
   const blood = document.getElementById('dc-bloodwork').value === 'yes';
   // Synchrony 2025-26 national averages
