@@ -17,7 +17,7 @@ faqs:
     a: "The Companion Animal Parasite Council recommends year-round, lifelong prevention. Its reasons include that by the time fleas are noticed they may already have laid eggs, ticks can transmit disease before they're found, and flea and tick seasons are shifting and vary by region."
   - q: "Is there a once-a-year flea and tick shot for dogs?"
     a: "Yes. In July 2025 the FDA approved Bravecto Quantum, a fluralaner injection given by a vet that protects dogs 6 months and older against fleas and most ticks for 12 months, and lone star ticks for 8 months. It isn't approved for cats. Like other isoxazoline products, it carries a warning about possible neurologic reactions such as tremors and seizures."
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 ---
 
 A single box of flea and tick chews can cost well over $100, but the useful number is the yearly total — and that varies several-fold depending on the type of product. Below are actual retail prices from Chewy, a large US online pet pharmacy, checked in November 2026. Your clinic's or local store's prices may differ.
@@ -109,6 +109,7 @@ Yes. In July 2025 the FDA approved Bravecto Quantum, a fluralaner injection give
 
 ## Related Articles
 
+- [Simparica Trio vs NexGard PLUS vs Credelio Quattro](/blog/simparica-trio-vs-nexgard-plus-vs-credelio-quattro-cost/) — all-in-one chews vs buying separately, by dog size
 - [ProHeart 12 Cost](/blog/proheart-12-cost/)
 - [Heartworm Treatment Cost](/blog/heartworm-treatment-cost/)
 - [Annual Cost of Owning a Dog](/blog/annual-cost-of-owning-a-dog/)

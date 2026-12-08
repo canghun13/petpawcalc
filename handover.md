@@ -3600,3 +3600,19 @@ BH에서 웹 도구 사용 한도로 못 한 것 처리:
 - **전수 입력 테스트(12/4 오후)**: 55개 도구 × 선택박스(기본값/첫 옵션) × 입력값(빈 값·0·음수·999999·0.4·10)을 Playwright로 자동 실행(/home/claude/work/fuzz.js). 결과창의 NaN/undefined/Infinity/음수 금액, 예외, 잘못된 값이 그대로 계산되는 경우를 수집.
   - 고친 것: 치과 비용(종 미선택 시 $NaN → 알림, 음수·42개 초과 치아 알림), 중성화 비용(종 미선택 시 예외 → 알림, 체중 음수/350lb 초과 알림), 체중 상한(칼로리·개/고양이 체중·펫 체중·생식·심장사상충·벼룩: 개 350lb/고양이 50lb 초과 시 확인 요청, 강아지 모드는 24주·250lb 초과), 보험료 추정(음수 견적·공제액, 보상률 0–100% 밖 알림), 임신 계산기 2개(교배일이 120일 넘게 지났으면 날짜 확인 요청 — 기존엔 "Day 702" 출력), 새끼고양이 나이 추정(음수 체중 알림 후 제외).
   - 재실행 결과 NaN·예외 0건. 남은 "그대로 계산" 항목은 선택박스만 있는 도구이거나 0이 정상값인 경우(0°F, 0세 신생아, 식비 0 등)라 정상.
+
+### 세션 BU — 주간 (12/8)
+**GSC(~12/5)**: 코어 업데이트 완료 후 2주차 — 11/30주 6일 노출 7,523·클릭 41·순위 23.5(11/23주 8,241·30·22.8). 일 노출 ~1,150–1,380로 안정, 클릭 일 6–8로 소폭 증가. 10월 중순 수준(주 13–16k, 순위 10) 회복은 아직.
+- 내보내기 차이(3개월 창이라 "새 7일 − 빠진 7일" — 주간 노출 그 자체가 아님, 지난주 해석 주의): 키튼 차트 +800(지난번 +428), guinea pig +572(순위 6.3), 보험 대기기간 트래커 +546(순위 23→18.6), 고양이 저체중 +496(23.8), 당뇨 +350(9.4), how-long-are-cats-pregnant +325(순위 46–48로 약함), ACL/TPLO +260(48.5 — 제목 변경 효과 아직 없음).
+- 쿼리: 고양이 저체중 묶음(is my cat underweight 545·underweight cat 473·why is my cat so skinny·cat losing weight in hindquarters 등 순위 23–40) — 포스트에 근육 손실 섹션 이미 있음, 손대지 않음. **bexacat cost/price(64+38, 순위 20–28)** → 당뇨 포스트 보강. cat bmi calculator 27(44위) — 고양이 체중 도구에 FBMI 언급만 있음, 후보로 보류.
+**색인(12/4)**: 크롤링됨-미색인 12(옛 글 + **/handover/** 7/12 크롤 — 지금은 _config exclude에 있어 빌드 안 됨, 조치 불필요), 발견됨-미색인 13(11월 비용 글, 여전히 미크롤).
+**Bing**: 기존 페이지 노출 유지(키튼 1,329·cat vet visits 1,261). 키워드 신호: "once a year flea and tick shot cost" 변형 다수(순위 2–5), "cost comparison of oral flea tick heartworm for dogs over 45 lb"(1.5), "credelio quattro cost vs buying separately"(1), "3 shots heartworm treatment 25 lb dog"(9). freelap은 의미 불명 — 무시.
+**GA(11/10–12/7)**: 활성 1,108, 직접 805(싱가포르 246), 구글 오가닉 205.
+
+**작업**
+- 신규 `simparica-trio-vs-nexgard-plus-vs-credelio-quattro-cost`(Bing 콤보 쿼리 대응, 수익성: 처방 구충제). 경쟁: 상품 페이지·Tractor Supply·AI 사이트 — 중간. 차별점: Chewy 6팩 정가로 20/40/70lb 연간 비용 + **NexGard+Heartgard Plus 별도 구매 대비 절약액이 체급 커질수록 $67–70 → $17–38 → $2–16로 줄어듦**, 보장 차이(Quattro 조충, NexGard PLUS 라임 표시), 이속사졸린 신경계 주의, 연 1회 주사(Bravecto Quantum·ProHeart 12) 링크. NexGard PLUS 17.1–33·66.1–132lb Chewy 가격은 못 찾아 "not checked". Bravecto Quantum 가격은 출처 상충(GoodRx "$350–400 추정" vs ThePricer $149–219)이라 안 씀.
+- 당뇨 포스트: Bexacat vs Senvelgo **체중별 월 비용** 표 추가(Senvelgo 1 mg/kg·$343.29/30 mL → kg당 월 ~$23; Bexacat 15 mg 1정·90정 $368.39 → 월 ~$124, 30정 $144.19 → ~$146; 손익분기 ~11.8 lb). 출시 당시 "$53 정가" 문구 → 현재 온라인 가격으로 FAQ·표 갱신.
+- 연결: flea-tick·ProHeart 관련글, 메인 패널(adult dog), llms, sources 2항목.
+**검증**: QA ALL CLEAN, 렌더 375px 넘침 0, JSON-LD 파싱 OK.
+**페이지 수**: tools 55 + posts 70 + checklists 16 = 141.
+**다음 후보**: cat FBMI 계산기(cat bmi calculator 쿼리 — 출처: Butterwick 2000 공식 확인 필요), 심장사상충 치료 체중별 멜라소민 3회 주사 비용(Bing 25lb 쿼리 — 기존 치료비 포스트 보강 여부 검토).
