@@ -19,7 +19,7 @@ faqs:
     a: "In the US field study, vomiting, diarrhea, lethargy and poor appetite occurred at rates broadly similar to a comparison group given another heartworm preventive. Allergic-type reactions occurred in about 2% of treated dogs versus 1.4% of the comparison group. Severe allergic reactions (anaphylaxis) can be fatal, which is why only certified vet staff can give it and why it should be used cautiously alongside vaccines."
   - q: "Does ProHeart 12 protect against fleas, ticks and intestinal worms?"
     a: "No fleas or ticks. It prevents heartworm for 12 months and treats hookworms the dog already has at the time of the injection, but hookworm reinfection can happen sooner. Many monthly heartworm chews also treat roundworms and hookworms every month, so ask your vet whether your dog needs separate flea, tick or intestinal worm control."
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 ProHeart 12 is a once-a-year injection, given at the vet's office, that prevents heartworm disease in dogs for 12 months. The FDA approved it in July 2019, and many owners now ask whether it's worth choosing over a monthly chew.
@@ -101,7 +101,7 @@ Most effects were similar between the groups. Severe allergic reactions are rare
 
 ProHeart 12 **prevents heartworm** for 12 months and **treats hookworms present at the time of the injection**. It doesn't protect against fleas or ticks, and hookworm reinfection can happen before the year is up.
 
-Many monthly heartworm chews also treat roundworms and hookworms every month, and some monthly combination products add flea and tick protection. If your dog needs flea and tick control anyway, compare the total — see [Flea & Tick Prevention Cost](/blog/flea-tick-prevention-cost/). Our [Heartworm Prevention Cost Calculator](/tools/heartworm-prevention-cost-calculator.html) compares a year of each option for your dog's size.
+Many monthly heartworm chews also treat roundworms and hookworms every month, and some monthly combination products add flea and tick protection. If your dog needs flea and tick control anyway, compare the total — see [Flea & Tick Prevention Cost](/blog/flea-tick-prevention-cost/), or [Bravecto Quantum Cost](/blog/bravecto-quantum-cost/) for ProHeart 12 paired with the yearly flea and tick shot against a year of Simparica Trio. Our [Heartworm Prevention Cost Calculator](/tools/heartworm-prevention-cost-calculator.html) compares a year of each option for your dog's size.
 
 ## Is It Worth It?
 
@@ -136,6 +136,7 @@ No fleas or ticks. It prevents heartworm for 12 months and treats hookworms the 
 ## Related Articles
 
 - [Simparica Trio vs NexGard PLUS vs Credelio Quattro](/blog/simparica-trio-vs-nexgard-plus-vs-credelio-quattro-cost/) — all-in-one chews vs buying separately, by dog size
+- [Bravecto Quantum Cost](/blog/bravecto-quantum-cost/) — the yearly flea and tick shot by weight, and paired with ProHeart 12
 - [Heartworm Test Cost — and Why a Negative Result Is Months Out of Date](/blog/heartworm-test-cost/)
 - [Heartworm Treatment Cost for Dogs](/blog/heartworm-treatment-cost/) — what a missed month can end up costing
 - [Flea & Tick Prevention Cost for Dogs and Cats](/blog/flea-tick-prevention-cost/)

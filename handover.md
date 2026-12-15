@@ -3616,3 +3616,19 @@ BH에서 웹 도구 사용 한도로 못 한 것 처리:
 **검증**: QA ALL CLEAN, 렌더 375px 넘침 0, JSON-LD 파싱 OK.
 **페이지 수**: tools 55 + posts 70 + checklists 16 = 141.
 **다음 후보**: cat FBMI 계산기(cat bmi calculator 쿼리 — 출처: Butterwick 2000 공식 확인 필요), 심장사상충 치료 체중별 멜라소민 3회 주사 비용(Bing 25lb 쿼리 — 기존 치료비 포스트 보강 여부 검토).
+
+### 세션 BV — 주간 (12/15)
+**GSC(~12/12)**: 12/7주 6일 노출 8,027·클릭 26·순위 19.8(11/30주 8,745·46·23.4) — 순위 개선 지속, 클릭은 주별 변동.
+- 내보내기 차이(3개월 창): 키튼 차트 +1,598(월령 쿼리 5–8개월 순위 25–35; "8 month old cat weigh" 82회지만 출처 있는 8개월 수치 없음 → 손대지 않음), guinea pig +646(6.4), 당뇨 +370(9.6; bexacat price 27위·senvelgo cost 20.5위 — 지난주 보강분, 대기), 고양이 저체중 23–25위, how-long-are-cats-pregnant ~45위, ACL/TPLO 48위(변화 없음). 신규 "age calculator math cats" 124회·4.7위.
+**색인(12/11)**: 발견됨-미색인 16(11월 비용 글 11개 + Vetmedin·알레르기 검사·고양이 기대수명·Zenrelia 등, 전부 미크롤), 크롤링됨-미색인 12(/handover/ 포함 — exclude 상태라 조치 불필요). 사용자 제공 Coverage로만 판단.
+**Bing**: "cat health checkup schedule" 320회·5.2위·클릭 0(+변형 189) → cat vet visits 제목에 "Checkup" 추가. "yearly flea and tick/heartworm injection cost" 변형 반복 → 신규 글.
+**GA(11/17–12/14)**: 활성 953, 직접 743(싱가포르 288), 구글 오가닉 131.
+
+**작업**
+- 신규 `bravecto-quantum-cost`(수익성: 처방 구충제·동물병원 시술). 경쟁: thepricer·webvet·patifyapp 등 "Bravecto Quantum cost" 단일 페이지 있음 → 차별점: 검증된 클리닉 가격표 4곳 체중 구간별 표(lowcostpetvaccines·99lbanimalclinic·lowcountrypet·GVC PDF 2026-09 갱신), **12개월 vs 8개월(론스타 진드기) 연환산** 대 NexGard 연간(Chewy $329/336/339), Bravecto 츄 대비, **같은 병원 가격표로 Quantum+ProHeart 12 vs Simparica Trio**(15lb 주사 $115 저렴 → 55lb 비슷 → 80lb 츄 $30 저렴). 롱테일: "bravecto quantum vs nexgard cost", "bravecto quantum and proheart 12 cost", "every 8 months".
+  - 지난 세션 요약의 Town & Country West(Marietta)·vots.vet 가격은 이번에 재확인 못 해서 제외. Brownsburg($255 vs 츄 1년 $270) 예시만 사용.
+- `how-often-vet-visits-cat` 제목: "…? Schedule by Age (2026)" → "…? Checkup Schedule by Age (2026)"(Bing CTR 0 대응, 키워드 반복 아님).
+- 연결: 메인 패널(dog), llms, sources 1항목, flea-tick·ProHeart·Simparica 본문+관련글.
+**검증**: QA ALL CLEAN, 렌더 375px 넘침 0, JSON-LD OK.
+**페이지 수**: tools 55 + posts 71 + checklists 16 = 142.
+**다음 후보**: cat FBMI 계산기(지난주 보류 유지), 심장사상충 치료 멜라소민 체중별 비용 보강 검토, Bravecto Quantum 신규 클리닉 가격표 나오면 표 갱신.

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How Often Do Cats Need to Go to the Vet? Schedule by Age (2026)"
+title: "How Often Do Cats Need to Go to the Vet? Checkup Schedule by Age (2026)"
 description: "Kittens every 3–4 weeks until 16–20 weeks, adult cats once a year, seniors every six months from about 9–10 years. The cat life stages vets use, what each visit is for — including in indoor cats — average US prices, and how to make the trip less stressful."
 category: Cat Care
 date: 2026-06-06
@@ -15,7 +15,7 @@ faqs:
     a: "The 2021 AAHA/AAFP Feline Life Stage Guidelines use kitten (birth to 1 year), young adult (1–6 years), mature adult (7–10 years) and senior (10 years and older), plus a separate end-of-life stage."
   - q: "How much does a cat vet visit cost?"
     a: "In a 2025–2026 national study of veterinary prices run for CareCredit by Synchrony, a routine cat exam averaged $57–$130, an FVRCP vaccine $34, rabies $31 and FeLV $33. A chemistry panel, which older cats usually need, averaged $144."
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 ---
 
 Cats are good at hiding illness, so by the time a problem is obvious at home it has often been developing for a while. Regular checkups are how it gets found sooner. This guide uses the visit schedule in a veterinarian-written PetMD guide (Jennifer Coates, DVM, 2025), the life stages in the 2021 AAHA/AAFP Feline Life Stage Guidelines, and average US prices from a 2025–2026 study of veterinary practices run for CareCredit by Synchrony.

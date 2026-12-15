@@ -17,7 +17,7 @@ faqs:
     a: "Yes. These chews prevent heartworm infection but don't kill adult heartworms, so dogs should be tested for an existing infection before starting, as the product labels state. A heartworm test usually costs about $35–$75."
   - q: "Is there a yearly shot instead of monthly chews?"
     a: "Partly. Bravecto Quantum is a once-a-year injection for fleas and ticks, and ProHeart 12 is a once-a-year injection for heartworm. Together they cover what an all-in-one chew covers except intestinal worms, but both are given and priced by your vet."
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 Simparica Trio, NexGard PLUS and Credelio Quattro are monthly chews that combine flea and tick protection with heartworm prevention and intestinal worm control in one tablet. They're often recommended as the simplest option, and the obvious question is whether one chew costs more or less than buying a flea and tick product and a heartworm preventive separately. The answer depends mostly on the size of the dog.
@@ -62,7 +62,7 @@ This compares brand-name products only. Generic heartworm preventives can cost l
 
 ## If You're Weighing the Yearly Shots Instead
 
-Two injections now cover most of the same ground for a year: Bravecto Quantum for fleas and ticks, approved by the FDA in July 2025, and ProHeart 12 for heartworm. Neither covers intestinal worms, and both are priced by the clinic rather than sold online. [ProHeart 12 Cost](/blog/proheart-12-cost/) compares the heartworm shot with monthly chews by weight, and [Flea and Tick Prevention Cost](/blog/flea-tick-prevention-cost/) covers Bravecto Quantum.
+Two injections now cover most of the same ground for a year: Bravecto Quantum for fleas and ticks, approved by the FDA in July 2025, and ProHeart 12 for heartworm. Neither covers intestinal worms, and both are priced by the clinic rather than sold online. [ProHeart 12 Cost](/blog/proheart-12-cost/) compares the heartworm shot with monthly chews by weight, and [Bravecto Quantum Cost](/blog/bravecto-quantum-cost/) prices the flea and tick shot by weight and compares the two shots together with a year of Simparica Trio at one clinic.
 
 ## Frequently Asked Questions
 
@@ -85,5 +85,6 @@ Partly. Bravecto Quantum is a once-a-year injection for fleas and ticks, and Pro
 
 - [Flea and Tick Prevention Cost for Dogs and Cats](/blog/flea-tick-prevention-cost/)
 - [ProHeart 12 Cost](/blog/proheart-12-cost/)
+- [Bravecto Quantum Cost](/blog/bravecto-quantum-cost/)
 - [Heartworm Test Cost](/blog/heartworm-test-cost/)
 - [Heartworm Treatment Cost](/blog/heartworm-treatment-cost/)

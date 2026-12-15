@@ -17,7 +17,7 @@ faqs:
     a: "The Companion Animal Parasite Council recommends year-round, lifelong prevention. Its reasons include that by the time fleas are noticed they may already have laid eggs, ticks can transmit disease before they're found, and flea and tick seasons are shifting and vary by region."
   - q: "Is there a once-a-year flea and tick shot for dogs?"
     a: "Yes. In July 2025 the FDA approved Bravecto Quantum, a fluralaner injection given by a vet that protects dogs 6 months and older against fleas and most ticks for 12 months, and lone star ticks for 8 months. It isn't approved for cats. Like other isoxazoline products, it carries a warning about possible neurologic reactions such as tremors and seizures."
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 A single box of flea and tick chews can cost well over $100, but the useful number is the yearly total — and that varies several-fold depending on the type of product. Below are actual retail prices from Chewy, a large US online pet pharmacy, checked in November 2026. Your clinic's or local store's prices may differ.
@@ -74,7 +74,7 @@ On July 10, 2025, the FDA approved **Bravecto Quantum** (fluralaner extended-rel
 - protects against the **lone star tick for 8 months**, so dogs exposed to it are re-dosed every 8 months,
 - is approved for dogs and puppies **6 months and older**, and **not for cats**.
 
-The FDA notes that isoxazoline products, the class fluralaner belongs to, have been associated with neurologic reactions including **muscle tremors, ataxia and seizures** in some dogs and cats, so your vet will review your dog's history first. Because the dose is weight-based and the injection is given in the clinic, the price is set by each practice; ask for a quote and compare it with a year of your current product.
+The FDA notes that isoxazoline products, the class fluralaner belongs to, have been associated with neurologic reactions including **muscle tremors, ataxia and seizures** in some dogs and cats, so your vet will review your dog's history first. Because the dose is weight-based and the injection is given in the clinic, the price is set by each practice; ask for a quote and compare it with a year of your current product. [Bravecto Quantum Cost](/blog/bravecto-quantum-cost/) lists published clinic prices by weight and compares them with a year of chews on the 12-month and 8-month schedules.
 
 ## If You Already Have Fleas
 
@@ -110,6 +110,7 @@ Yes. In July 2025 the FDA approved Bravecto Quantum, a fluralaner injection give
 ## Related Articles
 
 - [Simparica Trio vs NexGard PLUS vs Credelio Quattro](/blog/simparica-trio-vs-nexgard-plus-vs-credelio-quattro-cost/) — all-in-one chews vs buying separately, by dog size
+- [Bravecto Quantum Cost](/blog/bravecto-quantum-cost/) — the yearly flea and tick shot by weight vs a year of chews
 - [ProHeart 12 Cost](/blog/proheart-12-cost/)
 - [Heartworm Treatment Cost](/blog/heartworm-treatment-cost/)
 - [Annual Cost of Owning a Dog](/blog/annual-cost-of-owning-a-dog/)
