@@ -3632,3 +3632,21 @@ BH에서 웹 도구 사용 한도로 못 한 것 처리:
 **검증**: QA ALL CLEAN, 렌더 375px 넘침 0, JSON-LD OK.
 **페이지 수**: tools 55 + posts 71 + checklists 16 = 142.
 **다음 후보**: cat FBMI 계산기(지난주 보류 유지), 심장사상충 치료 멜라소민 체중별 비용 보강 검토, Bravecto Quantum 신규 클리닉 가격표 나오면 표 갱신.
+
+### 세션 BW — 주간 (12/21)
+**GSC(~12/19)**: 12/13주 노출 14,420·클릭 55·순위 17.3(12/6주 9,249·31·20.3) — 일 노출 1,500 → 2,500대로 급증. **11월 비용 글(발견됨-미색인이던 것) 17개가 이번 내보내기에서 처음 노출 발생**(seizure 175, vetmedin 172, cushing 100, dog diabetes 89, FIP, lymphoma, cataract, addison, zenrelia, solensia, ProHeart, hypothyroid, felycin, lump, allergy, simparica, cat life expectancy) → 색인 진입한 것으로 판단.
+- 내보내기 차이(3개월 창): 키튼 차트 +3,166(55k·순위 11, 월령 쿼리 15–35위 — 월령별 섹션 추가는 쿼리 반복이라 안 함), guinea pig +772, cats pregnant +592(44위), 고양이 저체중 +476(23위), cat-age-calculator +277(순위 39.6→25.2).
+- 쿼리: **"age calculator math cats" 382회·7.25위·클릭 0** → 고양이 나이 계산기에 계산식 보강. **guinea pig neuter 묶음 ~330회·5–9위·클릭 0**(how much does it cost to neuter a guinea pig 116 등) → 일반 비용 글 제목과 의도 불일치로 판단, 전용 글 신규. pimobendan cost/price 47(9–14위, Vetmedin 글), 보험 대기기간 쿼리 44–64위(트래커 이미 충분), golden retriever 겨울 운동 체크리스트(AI 프롬프트형 쿼리, 기존 체크리스트로 충분 — 무작업).
+**색인(12/18)**: 이번엔 크롤링됨-미색인만 제공 — 13(Simparica 12/19 크롤 후 대기 추가, 나머지 기존 + /handover/). 발견됨-미색인 자료 없음.
+**Bing**: cat health checkup schedule 371+239회 5위 클릭 0 지속(12/15 제목 변경 반영 대기). heartworm 25lb 3회 주사 비용 쿼리 2주 연속 → 심장사상충 치료 글 보강. cat vaccination schedule 50(9위), how much do cat vaccines cost 14(17위) — 고양이 백신 비용 글 후보.
+**GA(11/23–12/20)**: 활성 981, 직접 761(싱가포르 329), 구글 오가닉 146, bing 31. Bravecto Quantum 글 조회 4.
+
+**작업**
+- 신규 `guinea-pig-neuter-spay-cost`: 경쟁(peteducate·kavee·omlet·포럼 — 약함). 차별점: 미국 공개 가격표(Care For Paws FL $199–$249는 **수술비만**·마취/혈액검사 별도, Boulder Humane $250, 이그조틱 병원 ~$529 포함가, 스페이 ~$633, Chewy 인용 수의사 ovariectomy $600–$1,200 / OHE $1,500–$2,600), 수컷 중성화가 행동·싸움에 영향 없음(Wood Green), 수술 후 수 주 가임(RSPCA AU), 난소낭종 절반 이상·flank 접근(Illinois), VIN(감염이 최다 합병증, 먹고 배변 확인 후 퇴원), CEPSAF 마취 사망률(개 0.17·고양이 0.24·토끼 1.39%). 기니피그 3.8% 수치는 원문 확인 못 해 안 씀. 메인 패널엔 소동물 섹션이 없어 미추가(기존 토끼·기니피그 글과 동일).
+- `heartworm-treatment-cost` 보강: H3 "What Clinics Charge by Weight" — Emancipet $225/$325/$425/$495(포함 항목 넓음), SPCA of Texas $300/$425/$650/$725/$850(일부 제외, 8세 이상 불가, **12월 확인 시 치료 중단 상태**), HSHV 항목별 견적(Immiticide 회당 $105–$525, 총 $1,434–$3,430). 멜라소민 2.5 mg/kg(Immiticide 라벨) → 25lb ~28mg, 90lb ~102mg. 25lb 예시 패키지 $325–$425. 설명·FAQ 갱신.
+- `cat-age-calculator` 보강: "How Cat Aging Works: The Math" — AAFP 2021 차트(1개월=1, 3개월=4, 6개월=10, 1년=15, 2년=24, 이후 +4) 표·공식(24 + 4 × (나이 − 2))·예시. **계산 로직 수정**: 1세 미만이 선형(×15)이라 6개월=8로 나오던 것을 차트 점 보간으로(6개월=10, 9개월=13). 입력 step=any, FAQ·메타 설명 갱신.
+- sources.html: 3항목 추가(기니피그, 심장사상충 가격, AAFP 차트) + 기존 귀 항목의 슬래시 연결 문자열 때문에 375px에서 9px 넘치던 것 수정.
+- 연결: llms 2곳 갱신/추가, guinea-pig-vet-costs 본문+관련글, rabbit 관련글.
+**검증**: QA ALL CLEAN, 렌더 375px 넘침 0, JSON-LD OK, 고양이 나이 계산 AAFP 차트값과 일치(1개월~25년).
+**페이지 수**: tools 55 + posts 72 + checklists 16 = 143.
+**다음 후보**: 고양이 백신 비용(Bing 신호, 중복 확인 필요: puppy-kitten-vaccination-schedule에 비용 있는지), cat FBMI 계산기, 다중 반려동물 보험 할인(보험 CPC 높지만 AI 생성 경쟁 사이트 다수·보험사별 수치 상충 → 보류).

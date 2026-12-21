@@ -19,6 +19,7 @@ faqs:
     a: "Not necessarily. Healthy older rabbits can still be spayed, but the risk of existing uterine disease rises after about three years, so pre-surgery bloodwork and a full exam matter more. The 2022 Mäkitaipale study recommends removing the uterus as well as the ovaries in older rabbits, because a uterus that looks normal can still contain disease."
   - q: "Can a neutered male rabbit still get a female pregnant?"
     a: "Yes, for a while. Sperm and hormones take time to clear, and the House Rabbit Society notes that a newly neutered male can still impregnate a female for about 30 days after surgery. Keep him separated from unspayed females for at least that long."
+last_modified_at: 2026-12-21
 ---
 
 Spaying or neutering is the biggest planned vet bill most rabbit owners face, and the quotes can be confusing. The same surgery might be quoted at $200 in one town and over $1,000 in another, and a cat spay at the same clinic might cost less.
@@ -117,6 +118,7 @@ Yes, for a while. Sperm and hormones take time to clear, and the House Rabbit So
 
 - [New Rabbit Checklist](/checklists/new-rabbit-checklist.html) — setup, diet and first vet visit
 - [Guinea Pig Vet Costs](/blog/guinea-pig-vet-costs/) — typical prices and the problems that cost the most
+- [Guinea Pig Neuter and Spay Cost](/blog/guinea-pig-neuter-spay-cost/) — why most owners neuter the male, and what the quotes leave out
 - [Spay and Neuter Cost and Timing for Dogs and Cats](/blog/spay-neuter-cost-and-timing/)
 - [Spay & Neuter Recovery Timeline](/tools/spay-neuter-recovery-timeline.html)
 - [Post-Surgery Recovery Checklist](/checklists/post-surgery-recovery-checklist.html)

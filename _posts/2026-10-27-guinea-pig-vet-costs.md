@@ -19,6 +19,7 @@ faqs:
     a: "At least 10 mg per kilogram of body weight a day, according to the Merck Veterinary Manual, and about 30 mg per kilogram for pregnant females. Guinea pigs can't make their own vitamin C, so it has to come from fresh vitamin C-rich vegetables such as bell peppers and from guinea-pig-specific pellets, whose vitamin C degrades with storage. Deficiency can cause dental problems, swollen joints and bleeding."
   - q: "When does a guinea pig need an emergency vet?"
     a: "When it stops eating or stops producing droppings, has difficulty breathing, is straining or crying when urinating, has blood in its urine, or is hunched and unwilling to move. Guinea pigs hide illness well, so by the time signs are obvious the problem is often advanced, and a guinea pig that isn't eating should be seen the same day."
+last_modified_at: 2026-12-21
 ---
 
 Guinea pigs are often bought as an inexpensive first pet. The cage, hay and pellets are affordable. The vet bills are where people get surprised — not because routine care is expensive, but because guinea pigs need a vet who treats exotic pets, and their most common health problems tend to need anesthesia or surgery.
@@ -79,7 +80,7 @@ Ovarian cysts are very common in unspayed female guinea pigs. Post-mortem studie
 
 Published spay and neuter prices range from about $150 to over $600. The higher prices usually include pre-surgery bloodwork, IV fluids and pain relief. Those items matter, because small mammals are riskier to anesthetize than cats and dogs. The UK's large CEPSAF study of anesthetic deaths found that most small pet species had higher death rates than cats and dogs, with rabbits at about 1.39% compared with 0.24% for cats.
 
-So, as with rabbits, the cheapest quote isn't automatically the best deal. Ask how many guinea pigs the practice operates on, whether pain relief and fluids are included, and when they expect your guinea pig to start eating again. Our [Rabbit Spay and Neuter Cost](/blog/rabbit-spay-neuter-cost/) guide covers the same questions in more detail.
+So, as with rabbits, the cheapest quote isn't automatically the best deal. Ask how many guinea pigs the practice operates on, whether pain relief and fluids are included, and when they expect your guinea pig to start eating again. [Guinea Pig Neuter and Spay Cost](/blog/guinea-pig-neuter-spay-cost/) lists published clinic prices, what they leave out, and when each surgery is worth doing; [Rabbit Spay and Neuter Cost](/blog/rabbit-spay-neuter-cost/) covers the same questions for rabbits.
 
 ## Cheap Habits That Prevent Expensive Problems
 
@@ -123,6 +124,7 @@ When it stops eating or stops producing droppings, has difficulty breathing, is 
 
 ## Related Articles
 
+- [Guinea Pig Neuter and Spay Cost](/blog/guinea-pig-neuter-spay-cost/) — clinic prices, what they include, and recovery
 - [New Guinea Pig Checklist](/checklists/new-guinea-pig-checklist.html) — cage, diet, vitamin C and finding a vet
 - [Rabbit Spay and Neuter Cost](/blog/rabbit-spay-neuter-cost/) — the same anesthesia questions for rabbits
 - [New Rabbit Checklist](/checklists/new-rabbit-checklist.html)

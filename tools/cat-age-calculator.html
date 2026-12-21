@@ -2,7 +2,7 @@
 layout: tool
 permalink: /tools/cat-age-calculator.html
 title: Cat Age Calculator — Convert Cat Years to Human Years
-description: Find out how old your cat is in human years using the latest feline aging research. Free and instant — no signup needed.
+description: A cat's first year equals about 15 human years, the second adds 9, and each year after adds 4. Convert your cat's age, see the math and the AAFP age chart, and find its life stage.
 last_modified_at: 2026-12-01
 ---
 <script type="application/ld+json">
@@ -68,7 +68,7 @@ last_modified_at: 2026-12-01
       "name": "Does it work for kittens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, in half-year steps — enter 0.5 for a six-month-old. A cat's first year is worth roughly 15 human years and the tool spreads that evenly across the year, so six months comes out at about 8. Kittens actually develop fastest in the earliest months, so treat the figure at that age as a rough guide; the life-stage label is more useful than the exact number."
+        "text": "Yes. Enter the age as a fraction of a year: 0.25 for three months, 0.5 for six months. For kittens the calculator follows the AAFP chart, which puts a one-month-old at about 1 human year, a three-month-old at about 4 and a six-month-old at about 10, because kittens develop fastest in the earliest months."
       }
     }
   ]
@@ -84,7 +84,7 @@ last_modified_at: 2026-12-01
   <div class="tool-box">
     <div class="form-group">
       <label for="cat-age">Cat's Age (years)</label>
-      <input type="number" id="cat-age" min="0" max="30" step="0.5" placeholder="e.g. 5">
+      <input type="number" id="cat-age" min="0" max="30" step="any" placeholder="e.g. 5, or 0.25 for 3 months">
     </div>
     <button class="btn-calculate" onclick="calculateCatAge()">Calculate Human Age →</button>
 
@@ -99,8 +99,21 @@ last_modified_at: 2026-12-01
   </div>
 
   <div style="margin-top: 40px;">
-    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 12px;">How Cat Aging Works</h2>
-    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">A cat's first year equals roughly 15 human years. Their second year adds about 9 more. After that, each cat year is approximately 4 human years. This calculator follows the guidelines developed by the American Association of Feline Practitioners (AAFP).</p>
+    <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 12px;">How Cat Aging Works: The Math</h2>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The conversion follows the feline life stages chart published by the American Association of Feline Practitioners (AAFP) in 2021. It isn't a single multiplier. It's three steps:</p>
+    <ul style="color: var(--brown-mid); line-height: 1.7; margin: 0 0 16px 20px;">
+      <li><strong>The first year counts as 15 human years</strong>, and most of that comes early: about 1 at one month, 4 at three months and 10 at six months.</li>
+      <li><strong>The second year adds 9</strong>, so a 2-year-old cat is about 24.</li>
+      <li><strong>Every year after that adds 4.</strong></li>
+    </ul>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">From age 2 on, that gives a simple formula: <strong>human years = 24 + 4 × (cat's age − 2)</strong>. A 7-year-old cat is 24 + 4 × 5 = 44. A 12-year-old is 24 + 4 × 10 = 64. For ages under 2, the calculator reads between the chart's points, so a 9-month-old comes out at about 13 and an 18-month-old at about 20.</p>
+    <div class="table-wrapper" style="margin-bottom: 16px;">
+    <table style="width:100%; border-collapse: collapse; font-size: 0.9rem;">
+      <thead><tr><th style="text-align:left; padding: 8px 12px; border: 1px solid var(--border);">Cat's age</th><th style="text-align:left; padding: 8px 12px; border: 1px solid var(--border);">Human equivalent (years)</th></tr></thead>
+      <tbody><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">1 month</td><td style="padding: 8px 12px; border: 1px solid var(--border);">1</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">3 months</td><td style="padding: 8px 12px; border: 1px solid var(--border);">4</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">6 months</td><td style="padding: 8px 12px; border: 1px solid var(--border);">10</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">1 year</td><td style="padding: 8px 12px; border: 1px solid var(--border);">15</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">2 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">24</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">3 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">28</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">5 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">36</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">7 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">44</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">10 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">56</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">12 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">64</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">15 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">76</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">18 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">88</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">20 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">96</td></tr><tr><td style="padding: 8px 12px; border: 1px solid var(--border);">25 years</td><td style="padding: 8px 12px; border: 1px solid var(--border);">116</td></tr></tbody>
+    </table>
+    </div>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The "multiply by 7" rule gets both ends wrong. It makes a 1-year-old cat only 7, when by then most cats are close to full-grown and can already have kittens, and it makes a 15-year-old 105 rather than about 76.</p>
 
     <h2 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--brown); margin-bottom: 12px; margin-top: 28px;">Cat Life Stages at a Glance</h2>
     <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">The life stages used here follow the 2021 AAHA/AAFP Feline Life Stage Guidelines, which define four age-based stages plus an end-of-life stage that can arrive at any age. <strong>Kittens</strong> (birth to 1 year) need high-calorie growth nutrition and a full vaccine series. <strong>Young adults</strong> (1–6 years) are usually in peak condition — this is when feeding habits and annual checkups do the most for long-term health.</p>
@@ -139,7 +152,7 @@ last_modified_at: 2026-12-01
     <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">How old is my cat in human years?</h3>
     <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Rather than the old "multiply by seven" shortcut, the converter above uses the standard veterinary approach: a cat's first year is roughly equivalent to 15 human years, the second year adds about 9 more, and each year after that adds roughly 4. So a 3-year-old cat is about 28 in human terms and a 10-year-old is about 56.</p>
     <h3 style="font-family: var(--font-display); font-size: 1.05rem; color: var(--brown); margin-bottom: 8px; margin-top: 18px;">Does it work for kittens?</h3>
-    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Yes, in half-year steps — enter 0.5 for a six-month-old. A cat's first year is worth roughly 15 human years and the tool spreads that evenly across the year, so six months comes out at about 8. Kittens actually develop fastest in the earliest months, so treat the figure at that age as a rough guide; the life-stage label is more useful than the exact number.</p>
+    <p style="color: var(--brown-mid); line-height: 1.7; margin-bottom: 16px;">Yes. Enter the age as a fraction of a year: 0.25 for three months, 0.5 for six months. For kittens the calculator follows the AAFP chart, which puts a one-month-old at about 1 human year, a three-month-old at about 4 and a six-month-old at about 10, because kittens develop fastest in the earliest months.</p>
   </div>
 </div>
 
@@ -157,7 +170,12 @@ function calculateCatAge() {
 
   let humanAge;
   if (age <= 1) {
-    humanAge = Math.round(age * 15);
+    // AAFP 2021 chart points: 1 month = 1, 3 months = 4, 6 months = 10, 1 year = 15
+    const pts = [[0, 0], [1/12, 1], [0.25, 4], [0.5, 10], [1, 15]];
+    let i = 1;
+    while (age > pts[i][0]) i++;
+    const [x0, y0] = pts[i - 1], [x1, y1] = pts[i];
+    humanAge = Math.max(1, Math.round(y0 + (age - x0) / (x1 - x0) * (y1 - y0)));
   } else if (age <= 2) {
     humanAge = 15 + Math.round((age - 1) * 9);
   } else {
