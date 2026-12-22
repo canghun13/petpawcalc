@@ -3659,6 +3659,6 @@ BH에서 웹 도구 사용 한도로 못 한 것 처리:
 - 깨진 내부 링크 0, 미완성 문구(coming soon·TODO 등) 0, 신뢰 페이지 7종 있음, 제목 브랜드 중복은 BP 때 수정 완료(GA의 "— PetPawCalc — PetPawCalc"는 과거 기록).
 - **핵심 발견**: 12/18 크롤링됨-미색인 13개 중 10개가 **11/24–25 전면 재작성 이전에 마지막으로 크롤링**됨(7/7×4, 7/10, 8/20, 9/9, 9/24, 9/29, 11/15–16). 구글은 고친 버전을 아직 못 봤고, 11/25 재신청도 그 상태에서 심사됨. 11월 비용 글 17개는 이번 주에야 처음 노출.
 **조치**: 404 페이지에서 애드센스 스크립트 제외(default.html `unless page.url == '/404.html'` — "코드만 있는 빈 페이지" 회피). 콘텐츠 대량 재작성은 하지 않음(효과 대비 위험).
-**사용자 할 일(코드 밖)**: GSC URL 검사 → 색인 생성 요청 10개(how-much-does-a-vet-visit-cost, why-is-my-cat-always-hungry, what-to-feed-pregnant-dog, how-to-reduce-vet-costs-for-cats, how-much-should-senior-dog-eat, puppy-kitten-vaccination-schedule, how-long-are-dogs-pregnant, dog-age-human-years, how-much-to-feed-a-dog, how-to-tell-if-dog-is-overweight, tools/dog-separation-anxiety-screener). /handover/는 이미 404라 자연 제거(원하면 삭제 도구).
+**사용자 할 일(코드 밖)**: GSC URL 검사 → 색인 생성 요청 11개(how-much-does-a-vet-visit-cost, why-is-my-cat-always-hungry, what-to-feed-pregnant-dog, how-to-reduce-vet-costs-for-cats, how-much-should-senior-dog-eat, puppy-kitten-vaccination-schedule, how-long-are-dogs-pregnant, dog-age-human-years, how-much-to-feed-a-dog, how-to-tell-if-dog-is-overweight, tools/dog-separation-anxiety-screener). /handover/는 이미 404라 자연 제거(원하면 삭제 도구).
 **재신청 시점**: 위 페이지 최종 크롤 날짜가 11/25 이후로 바뀌고 크롤링됨-미색인 수가 줄어든 뒤(대략 1월 중순). 주간 작업 때 Coverage로 확인.
 **선택 사항(사용자 결정)**: 본인 반려동물 실사진 등 직접 경험 요소 — 실명 불필요.
