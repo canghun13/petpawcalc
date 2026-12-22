@@ -101,10 +101,6 @@ last_modified_at: 2026-11-25
         </select>
         <select id="last-visit-year" style="flex:1.5; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.95rem; background: var(--white); color: var(--brown);">
           <option value="">Year</option>
-          <option value="2023">2023</option>
-          <option value="2024">2024</option>
-          <option value="2025">2025</option>
-          <option value="2026">2026</option>
         </select>
       </div>
     </div>
@@ -272,6 +268,8 @@ function doPrint(dateId) {
 }
 </script>
 <script>
+(function () { const s = document.getElementById('last-visit-year'), y = new Date().getFullYear(); for (let i = y + (-6); i <= y + (0); i++) { const o = document.createElement('option'); o.value = i; o.textContent = i; s.appendChild(o); } })();
+
 function formatDate(date) {
   const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   return `${months[date.getMonth()]} ${date.getFullYear()}`;
@@ -346,6 +344,8 @@ function calculateVetSchedule() {
   const intervalMonths = getVisitInterval(stage, healthStatus);
 
   const lastVisit = new Date(parseInt(lastYear), parseInt(lastMonth), 1);
+  const nowCheck = new Date();
+  if (lastVisit > new Date(nowCheck.getFullYear(), nowCheck.getMonth(), 1)) { alert("The last visit can't be in the future."); return; }
   const nextVisit = addMonths(lastVisit, intervalMonths);
   const now = new Date();
 
@@ -370,7 +370,7 @@ function calculateVetSchedule() {
 
   const stageLabels = {
     puppy: 'Puppy — visits every 3–4 weeks until about 16–20 weeks',
-    adult: 'Adult — yearly checkup (the first booster is about a year after the last puppy visit)',
+    adult: totalMonths < 24 ? 'Adult — yearly checkup (the first booster is about a year after the last puppy visit)' : 'Adult — yearly checkup',
     senior: 'Senior — checkup every 6 months'
   };
 

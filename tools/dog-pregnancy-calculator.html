@@ -108,9 +108,6 @@ last_modified_at: 2026-11-25
         </select>
         <select id="mating-year" style="flex:1.5; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.95rem; background: var(--white); color: var(--brown);">
           <option value="">Year</option>
-          <option value="2025">2025</option>
-          <option value="2026">2026</option>
-          <option value="2027">2027</option>
         </select>
       </div>
     </div>
@@ -231,6 +228,8 @@ last_modified_at: 2026-11-25
 </div>
 
 <script>
+(function () { const s = document.getElementById('mating-year'), y = new Date().getFullYear(); for (let i = y + (-1); i <= y + (1); i++) { const o = document.createElement('option'); o.value = i; o.textContent = i; s.appendChild(o); } })();
+
 const weeks = [
   { week: 1, title: "Week 1 — Mating and fertilization",
     desc: "Eggs need 2–3 days to mature after ovulation before they can be fertilized. No outward signs.",
@@ -273,6 +272,7 @@ function calculatePregnancy() {
   }
 
   const mating = new Date(parseInt(year), parseInt(month), parseInt(day));
+  if (mating.getDate() !== parseInt(day)) { alert("That date doesn't exist. Please check the day and month."); return; }
   const spread = type === 'ovulation' ? 2 : 7;
   const due = new Date(mating);
   due.setDate(due.getDate() + 63);

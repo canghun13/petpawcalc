@@ -92,10 +92,6 @@ last_modified_at: 2026-11-25
         </select>
         <select id="heat-year" style="flex:1.5; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 0.95rem; background: var(--white); color: var(--brown);">
           <option value="">Year</option>
-          <option value="2024">2024</option>
-          <option value="2025">2025</option>
-          <option value="2026">2026</option>
-          <option value="2027">2027</option>
         </select>
       </div>
     </div>
@@ -169,6 +165,8 @@ last_modified_at: 2026-11-25
 </div>
 
 <script>
+(function () { const s = document.getElementById('heat-year'), y = new Date().getFullYear(); for (let i = y + (-2); i <= y + (0); i++) { const o = document.createElement('option'); o.value = i; o.textContent = i; s.appendChild(o); } })();
+
 function formatDate(date) {
   const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   return `${months[date.getMonth()]} ${date.getDate()}, ${date.getFullYear()}`;
@@ -192,6 +190,13 @@ function calculateCatHeat() {
   }
 
   const lastHeat = new Date(parseInt(year), parseInt(month), parseInt(day));
+  if (lastHeat.getDate() !== parseInt(day)) { alert("That date doesn't exist. Please check the day and month."); return; }
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  if (lastHeat > today) { alert("The first day of her last heat can't be in the future."); return; }
+  if (addDays(lastHeat, 42) < today) {
+    alert('Her next heat would have started by ' + formatDate(addDays(lastHeat, 42)) + ' at the latest (cycles run 1–6 weeks), so that date is too long ago to predict from. Please enter the first day of her most recent heat.');
+    return;
+  }
   // VCA averages: heat about 7 days (1–21); break about 7 days (2–19); whole cycle 1–6 weeks, average about 3 weeks.
   const heatEnd = addDays(lastHeat, 7);
   const nextHeat = addDays(lastHeat, 21);
