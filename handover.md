@@ -3650,3 +3650,15 @@ BH에서 웹 도구 사용 한도로 못 한 것 처리:
 **검증**: QA ALL CLEAN, 렌더 375px 넘침 0, JSON-LD OK, 고양이 나이 계산 AAFP 차트값과 일치(1개월~25년).
 **페이지 수**: tools 55 + posts 72 + checklists 16 = 143.
 **다음 후보**: 고양이 백신 비용(Bing 신호, 중복 확인 필요: puppy-kitten-vaccination-schedule에 비용 있는지), cat FBMI 계산기, 다중 반려동물 보험 할인(보험 CPC 높지만 AI 생성 경쟁 사이트 다수·보험사별 수치 상충 → 보류).
+
+### 세션 BX — 애드센스 "가치 없는 콘텐츠" 재점검 (12/22)
+사용자: 독창성·사용자 가치 기준으로 괜찮은지, 전체 점검, 광고 게재는 안 하더라도 승인은 받고 싶음(실업급여 사유).
+**점검 결과(콘텐츠 자체는 큰 문제 없음)**
+- 분량: 포스트 최소 944단어(중앙 1,345), 도구 최소 656(중앙 1,030), 체크리스트 최소 752. 얇은 페이지 없음.
+- 페이지 쌍 유사도(종 단어 정규화 5-gram): 최고 개/고양이 QoL 계산기 0.40(같은 HHHHHMM 척도 설명이라 정상 범위), 개 임신 계산기↔임신 기간 글 0.37(공유 문장 9/60, 사실 표 수준), 덴탈 계산기↔덴탈 글 0.32(6/50). BP(11/24) 때의 문단 복제는 해소된 상태.
+- 깨진 내부 링크 0, 미완성 문구(coming soon·TODO 등) 0, 신뢰 페이지 7종 있음, 제목 브랜드 중복은 BP 때 수정 완료(GA의 "— PetPawCalc — PetPawCalc"는 과거 기록).
+- **핵심 발견**: 12/18 크롤링됨-미색인 13개 중 10개가 **11/24–25 전면 재작성 이전에 마지막으로 크롤링**됨(7/7×4, 7/10, 8/20, 9/9, 9/24, 9/29, 11/15–16). 구글은 고친 버전을 아직 못 봤고, 11/25 재신청도 그 상태에서 심사됨. 11월 비용 글 17개는 이번 주에야 처음 노출.
+**조치**: 404 페이지에서 애드센스 스크립트 제외(default.html `unless page.url == '/404.html'` — "코드만 있는 빈 페이지" 회피). 콘텐츠 대량 재작성은 하지 않음(효과 대비 위험).
+**사용자 할 일(코드 밖)**: GSC URL 검사 → 색인 생성 요청 10개(how-much-does-a-vet-visit-cost, why-is-my-cat-always-hungry, what-to-feed-pregnant-dog, how-to-reduce-vet-costs-for-cats, how-much-should-senior-dog-eat, puppy-kitten-vaccination-schedule, how-long-are-dogs-pregnant, dog-age-human-years, how-much-to-feed-a-dog, how-to-tell-if-dog-is-overweight, tools/dog-separation-anxiety-screener). /handover/는 이미 404라 자연 제거(원하면 삭제 도구).
+**재신청 시점**: 위 페이지 최종 크롤 날짜가 11/25 이후로 바뀌고 크롤링됨-미색인 수가 줄어든 뒤(대략 1월 중순). 주간 작업 때 Coverage로 확인.
+**선택 사항(사용자 결정)**: 본인 반려동물 실사진 등 직접 경험 요소 — 실명 불필요.
