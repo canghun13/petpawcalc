@@ -237,6 +237,7 @@ function doPrintCct(dateId) {
 function fmtDateCct(d) { return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }); }
 function calculateCarrierPlan() {
   const appt = new Date(+document.getElementById('cct-year').value, +document.getElementById('cct-month').value, +document.getElementById('cct-day').value);
+  if (appt.getDate() !== +document.getElementById('cct-day').value) { alert("That date doesn't exist. Please check the day and month."); return; }
   const reaction = document.getElementById('cct-reaction').value;
   const type = document.getElementById('cct-carrier-type').value;
   const today = new Date(); today.setHours(0, 0, 0, 0);

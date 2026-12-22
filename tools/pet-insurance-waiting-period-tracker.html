@@ -316,6 +316,7 @@ function calculateWaitingPeriods() {
   }
 
   const effectiveDate = new Date(parseInt(year), parseInt(month), parseInt(day));
+  if (effectiveDate.getDate() !== parseInt(day)) { alert("That date doesn't exist. Please check the day and month."); return; }
   const orthoDays = orthoSelect === 'same' ? illnessDays : parseInt(orthoSelect);
 
   const accidentStart = addDaysWp(effectiveDate, accidentDays);

@@ -334,6 +334,7 @@ function calculateRecoveryTimeline() {
   }
 
   const surgeryDate = new Date(parseInt(year), parseInt(month), parseInt(day));
+  if (surgeryDate.getDate() !== parseInt(day)) { alert("That date doesn't exist. Please check the day and month."); return; }
   const key = `${species}_${sex}`;
   const profile = RECOVERY_PROFILES[key];
 

@@ -240,6 +240,7 @@ function addDaysCad(date, days) { const d = new Date(date); d.setDate(d.getDate(
 function fmtDateCad(d) { return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }); }
 function calculateCarDesensitization() {
   const start = new Date(+document.getElementById('cad-year').value, +document.getElementById('cad-month').value, +document.getElementById('cad-day').value);
+  if (start.getDate() !== +document.getElementById('cad-day').value) { alert("That date doesn't exist. Please check the day and month."); return; }
   const age = document.getElementById('cad-age').value;
   const type = document.getElementById('cad-type').value;
   const vet = document.getElementById('cad-vet').value === 'yes';

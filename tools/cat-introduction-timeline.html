@@ -278,6 +278,7 @@ function addDaysCit(date, days) { const d = new Date(date); d.setDate(d.getDate(
 function fmtDateCit(d) { return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
 function calculateCatIntro() {
   const arrival = new Date(+document.getElementById('cit-year').value, +document.getElementById('cit-month').value, +document.getElementById('cit-day').value);
+  if (arrival.getDate() !== +document.getElementById('cit-day').value) { alert("That date doesn't exist. Please check the day and month."); return; }
   const nw = document.getElementById('cit-new').value;
   const residents = +document.getElementById('cit-resident-count').value;
   const step = +document.getElementById('cit-step').value;

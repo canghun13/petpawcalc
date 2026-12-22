@@ -252,7 +252,9 @@ function addDaysDit(date, days) { const d = new Date(date); d.setDate(d.getDate(
 function fmtDateDit(d) { return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
 function calculateDogIntro() {
   const meet = readDate('dit');
+  if (meet.getDate() !== +document.getElementById('dit-day').value) { alert("That date doesn't exist. Please check the day and month."); return; }
   let tense = readDate('dit-tense');
+  if (tense.getDate() !== +document.getElementById('dit-tense-day').value) { alert("That date doesn't exist. Please check the day and month."); return; }
   if (tense < meet) tense = meet;
   const puppy = document.getElementById('dit-new-dog-type').value === 'puppy';
   const residents = +document.getElementById('dit-resident-count').value;

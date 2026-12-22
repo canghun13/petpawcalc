@@ -244,6 +244,7 @@ function addDaysPtp(date, days) { const d = new Date(date); d.setDate(d.getDate(
 function fmtDatePtp(d) { return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }); }
 function calculateTravelTimeline() {
   const arrival = new Date(+document.getElementById('ptp-year').value, +document.getElementById('ptp-month').value, +document.getElementById('ptp-day').value);
+  if (arrival.getDate() !== +document.getElementById('ptp-day').value) { alert("That date doesn't exist. Please check the day and month."); return; }
   const dest = document.getElementById('ptp-dest').value;
   const dog = document.getElementById('ptp-species').value === 'dog';
   const chipped = document.getElementById('ptp-microchip').value === 'yes';
